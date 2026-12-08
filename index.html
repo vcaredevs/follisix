@@ -6,958 +6,1412 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <title>VCare</title>
-
   </head>
 
   <body class="m-0 bg-[#f8f6f1] font-sans">
 
     <!-- ================= HEADER ================= -->
-     <header class="vc-header sticky top-0 z-50 border-b border-slate-100 bg-white text-slate-800">
-    <div class="mx-auto flex h-[72px] items-center justify-between px-4 sm:px-8 lg:px-16">
+    <header class="vc-header sticky top-0 z-50 border-b border-slate-100 bg-white text-slate-800">
+      <div class="mx-auto flex h-[72px] items-center justify-between px-4 sm:px-8 lg:px-16">
 
-      <a href="/" class="block">
-        <img src="./src/images/vcarelogo.svg" alt="VCare" class="block h-auto w-[78px]" />
-      </a>
+        <a href="/" class="block">
+          <img src="./src/images/vcarelogo.svg" alt="VCare" class="block h-auto w-[78px]" />
+        </a>
 
-      <nav class="hidden xl:block" aria-label="Main">
-        <ul class="flex items-center gap-10 text-[15px]">
-          <li><a href="#injectables" class="transition-colors hover:text-[#003B8B]">Injectables</a></li>
-          <!-- <li><a href="#results" class="transition-colors hover:text-[#003B8B]">Results</a></li> -->
-          <li><a href="#doctors" class="transition-colors hover:text-[#003B8B]">Our Doctors</a></li>
-          <li><a href="#about" class="transition-colors hover:text-[#003B8B]">About VCare</a></li>
-          <li><a href="#reviews" class="transition-colors hover:text-[#003B8B]">Reviews</a></li>
-          <li><a href="#faqs" class="transition-colors hover:text-[#003B8B]">FAQs</a></li>
+        <nav class="hidden xl:block" aria-label="Main">
+          <ul class="flex items-center gap-10 text-[15px]">
+            <li><a href="#injectables" class="transition-colors hover:text-[#003B8B]">Injectables</a></li>
+            <!-- <li><a href="#results" class="transition-colors hover:text-[#003B8B]">Results</a></li> -->
+            <li><a href="#doctors" class="transition-colors hover:text-[#003B8B]">Our Doctors</a></li>
+            <li><a href="#about" class="transition-colors hover:text-[#003B8B]">About VCare</a></li>
+            <li><a href="#reviews" class="transition-colors hover:text-[#003B8B]">Reviews</a></li>
+            <li><a href="#faqs" class="transition-colors hover:text-[#003B8B]">FAQs</a></li>
+          </ul>
+        </nav>
+
+        <div class="hidden items-center gap-4 xl:flex">
+          <a href="tel:+910000000000"
+            class="flex items-center gap-3 rounded-md border border-[#b9d84a] px-4 py-2.5 text-[15px] text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
+            Connect With Us
+            <span class="grid h-6 w-6 place-items-center rounded bg-[#003B8B]">
+              <svg class="h-3.5 w-3.5 text-[#b9d84a]" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/>
+              </svg>
+            </span>
+          </a>
+
+          <a href="#book"
+            class="flex items-center gap-3 rounded-md bg-[#003B8B] px-4 py-3 text-[15px] text-white transition-colors hover:bg-[#062C65]">
+            Book Free Consultation
+            <span class="grid h-5 w-5 place-items-center rounded bg-[#b9d84a]">
+              <img src="./src/images/leftarrw.svg" alt="" />
+            </span>
+          </a>
+        </div>
+
+        <button id="menu-btn" type="button"
+          class="grid h-10 w-10 place-items-center rounded-md border border-slate-200 text-[#003B8B] xl:hidden"
+          aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+
+          <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+
+          <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 pb-6 pt-2 sm:px-8 xl:hidden">
+        <ul class="divide-y divide-slate-100 text-base">
+          <li><a href="#injectables" class="block py-3">Injectables</a></li>
+          <!-- <li><a href="#results" class="block py-3">Results</a></li> -->
+          <li><a href="#doctors" class="block py-3">Our Doctors</a></li>
+          <li><a href="#about" class="block py-3">About VCare</a></li>
+          <li><a href="#reviews" class="block py-3">Reviews</a></li>
+          <li><a href="#faqs" class="block py-3">FAQs</a></li>
         </ul>
-      </nav>
 
-      <div class="hidden items-center gap-4 xl:flex">
-        <a href="tel:+910000000000"
-          class="flex items-center gap-3 rounded-md border border-[#b9d84a] px-4 py-2.5 text-[15px] text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
-          Connect With Us
-          <span class="grid h-6 w-6 place-items-center rounded bg-[#003B8B]">
-            <svg class="h-3.5 w-3.5 text-[#b9d84a]" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/>
-            </svg>
-          </span>
-        </a>
+        <div class="mt-4 flex flex-col gap-3 sm:flex-row">
+          <a href="tel:+910000000000"
+            class="flex flex-1 items-center justify-center gap-3 rounded-md border border-[#b9d84a] px-4 py-3 text-[#003B8B]">
+            Connect With Us
+          </a>
 
-        <a href="#book"
-          class="flex items-center gap-3 rounded-md bg-[#003B8B] px-4 py-3 text-[15px] text-white transition-colors hover:bg-[#062C65]">
-          Book Free Consultation
-          <span class="grid h-5 w-5 place-items-center rounded bg-[#b9d84a]">
-            <img src="./src/images/leftarrw.svg" alt="" />
-          </span>
-        </a>
+          <a href="#book"
+            class="flex flex-1 items-center justify-center gap-3 rounded-md bg-[#003B8B] px-4 py-3 text-white">
+            Book Free Consultation
+            <img src="./src/images/rgtarrow.svg" alt="" />
+          </a>
+        </div>
       </div>
+    </header>
 
-      <button id="menu-btn" type="button"
-        class="grid h-10 w-10 place-items-center rounded-md border border-slate-200 text-[#003B8B] xl:hidden"
-        aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
 
-        <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M4 7h16M4 12h16M4 17h16"/>
-        </svg>
+    <!-- ================= FOLLISIX BANNER ================= -->
+    <section class="w-full overflow-hidden">
+      <div class="swiper bannerSwiper relative w-full">
+        <div class="swiper-wrapper">
 
-        <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M6 6l12 12M18 6L6 18"/>
-        </svg>
-      </button>
-    </div>
+          <!-- Banner 1 -->
+          <div class="swiper-slide">
+            <div class="relative w-full overflow-hidden bg-[#002b43]">
 
-    <!-- MOBILE MENU -->
-    <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 pb-6 pt-2 sm:px-8 xl:hidden">
-      <ul class="divide-y divide-slate-100 text-base">
-        <li><a href="#injectables" class="block py-3">Injectables</a></li>
-        <!-- <li><a href="#results" class="block py-3">Results</a></li> -->
-        <li><a href="#doctors" class="block py-3">Our Doctors</a></li>
-        <li><a href="#about" class="block py-3">About VCare</a></li>
-        <li><a href="#reviews" class="block py-3">Reviews</a></li>
-        <li><a href="#faqs" class="block py-3">FAQs</a></li>
-      </ul>
+              <!-- Background Image -->
+              <picture>
+                <source
+                  media="(max-width: 767px)"
+                  srcset="./src/images/Follisix%20Banner%20Landing%20mob.webp"
+                />
+                <img
+                  src="./src/images/Follisix%20Banner%20desk.webp"
+                  alt="Follisix by VCare - 7 Day Home Care Routine"
+                  class="block h-auto min-h-[600px] w-full object-cover md:min-h-0"
+                />
+              </picture>
 
-      <div class="mt-4 flex flex-col gap-3 sm:flex-row">
-        <a href="tel:+910000000000"
-          class="flex flex-1 items-center justify-center gap-3 rounded-md border border-[#b9d84a] px-4 py-3 text-[#003B8B]">
-          Connect With Us
-        </a>
+              <!-- Banner Overlay -->
+              <div class="absolute inset-0 z-10">
 
-        <a href="#book"
-          class="flex flex-1 items-center justify-center gap-3 rounded-md bg-[#003B8B] px-4 py-3 text-white">
-          Book Free Consultation
-          <img src="./src/images/rgtarrow.svg" alt="" />
-        </a>
+                <!-- Main Heading and Buttons -->
+                <div class="absolute bottom-[17%] left-[5%] max-w-[780px] !text-white md:bottom-[14%]">
+                  <h1 class="mb-5 !text-start !text-white">
+                    Grow your hair back in simple<br class="hidden md:block " />
+                    7-Day Home Care Routine!
+                  </h1>
+
+                  <div class="flex flex-wrap items-center gap-3">
+                    <a
+                      href="#book"
+                      class="inline-flex items-center gap-3 rounded-md border border-white/50 px-4 py-3 text-sm font-medium text-white transition hover:bg-white hover:text-[#062C45]"
+                    >
+                      Book Free Consultation
+                      <span class="flex h-5 w-5 items-center justify-center rounded bg-[#B5D214] text-black">
+                        <img src="/src/images/leftarrw.svg" alt="">
+                      </span>
+                    </a>
+
+                    <a
+                      href="#kit"
+                      class="inline-flex items-center gap-3 rounded-md bg-white px-4 py-3 text-sm font-medium text-[#062C45] transition hover:bg-[#FFD36B]"
+                    >
+                      Discover the New Kit
+                      <span class="flex h-5 w-5 items-center justify-center rounded bg-[#062C45] text-white">
+                        <img src="/src/images/arrowleftlef.svg" alt="">
+                      </span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Bottom Information Bar -->
+                <div class="absolute bottom-[3%] left-[5%] right-[2%] hidden border-t border-white/60 pt-5 text-sm text-white md:flex md:items-center md:justify-between">
+                  <p class="!text-[#FFFFFF]">Trichology Expertise</p>
+                  <p class="!text-[#FFFFFF]">Bringing Professional Hair Care Closer to You</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Banner 2 -->
+          <div class="swiper-slide">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="./src/images/injectable_Banner-mob-02.webp"
+              />
+              <img
+                src="./src/images/injectable%20Banner-desc-02.webp"
+                alt="VCare treatment banner"
+                class="block h-auto w-full object-cover"
+              />
+            </picture>
+          </div>
+
+        </div>
+
+        <!-- Previous Arrow -->
+        <button
+          type="button"
+          class="bannerPrev absolute left-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:left-6 md:h-11 md:w-11"
+          aria-label="Previous banner"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24" fill="none"
+            stroke="#FFFFFF" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"
+            class="h-5 w-5">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <!-- Next Arrow -->
+        <button
+          type="button"
+          class="bannerNext absolute right-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:right-6 md:h-11 md:w-11"
+          aria-label="Next banner"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24" fill="none"
+            stroke="#FFFFFF" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"
+            class="h-5 w-5">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+
+        <!-- Pagination -->
+        <div class="bannerPagination absolute bottom-3 left-0 z-20 flex w-full justify-center"></div>
+
       </div>
-    </div>
-  </header>
+    </section>
 
-   
-<!-- ================= FOLLISIX BANNER ================= -->
-<section class="w-full overflow-hidden">
-  <div class="swiper bannerSwiper relative w-full">
-    <div class="swiper-wrapper">
 
-      <!-- Banner 1 -->
-      <div class="swiper-slide">
-        <div class="relative w-full overflow-hidden bg-[#002b43]">
+    <section class="relative z-10 w-full rounded-b-[40px] bg-white ">
+      <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
 
-          <!-- Background Image -->
-          <picture>
-            <source
-              media="(max-width: 767px)"
-              srcset="./src/images/Follisix Banner Landing mob.webp"
-            />
-            <img
-              src="./src/images/Follisix Banner desk.webp"
-              alt="Follisix by VCare - 7 Day Home Care Routine"
-              class="block h-auto min-h-[600px] w-full object-cover md:min-h-0"
-            />
-          </picture>
+        <div class="overflow-hidden bg-white ">
+          <div class="grid grid-cols-1 items-center md:grid-cols-2">
 
-          <!-- Banner Overlay -->
-          <div class="absolute inset-0 z-10">
-
-           
-           
-
-            <!-- Main Heading and Buttons -->
-            <div class="absolute bottom-[17%] left-[5%] max-w-[780px] !text-white md:bottom-[14%]">
-              <h1 class="mb-5 !text-start !text-white">
-                Grow your hair back in simple<br class="hidden md:block " />
-                7-Day Home Care Routine!
-              </h1>
-
-              <div class="flex flex-wrap items-center gap-3">
-                <a
-                  href="#booking"
-                  class="inline-flex items-center gap-3 rounded-md border border-white/50 px-4 py-3 text-sm font-medium text-white transition hover:bg-white hover:text-[#062C45]"
-                >
-                  Book Free Consultation
-                  <span class="flex h-5 w-5 items-center justify-center rounded bg-[#B5D214] text-black">
-                   <img src="/src/images/leftarrw.svg" alt="">
-                  </span>
-                </a>
-
-                <a
-                  href="#kit"
-                  class="inline-flex items-center gap-3 rounded-md bg-white px-4 py-3 text-sm font-medium text-[#062C45] transition hover:bg-[#FFD36B]"
-                >
-                  Discover the New Kit
-                  <span class="flex h-5 w-5 items-center justify-center rounded bg-[#062C45] text-white">
-                  <img src="/src/images/arrowleftlef.svg" alt="">
-                  </span>
-                </a>
+            <!-- LEFT: kit image -->
+            <div class="p-4 md:py-10 md:pl-10 md:pr-10 mt-20">
+              <div class="flex items-center justify-center overflow-hidden rounded-md bg-[#FFE1A2] ">
+                <img
+                  src="./src/images/Follisix%202.png"
+                  alt="Follisix Hair Care Kit"
+                  class="h-full w-full object-cover"
+                />
               </div>
             </div>
 
-            <!-- Right Side Branding -->
-            <!-- <div class="absolute right-[5%] top-[55%] hidden -translate-y-1/2 text-white md:block">
-              
-             
+            <!-- RIGHT: text, with dashed divider on desktop -->
+            <div class="flex flex-col justify-center px-5 py-8 md:border-l md:border-dashed md:border-[#201719]/60 md:px-[76px] md:py-10  ">
+              <p class="text-[11px] font-medium text-[#201719]">
+                Follisix Hair Care Kit
+              </p>
 
-           
-            </div> -->
+              <h1 class="mt-3 text-2xl font-bold uppercase !text-start leading-tight text-[#201719] md:text-[32px] md:leading-[40px]">
+                Clinical Hair Care.<br class="hidden md:block" />
+                Now in Your Home.
+              </h1>
 
-            <!-- Bottom Information Bar -->
-            <div class="absolute bottom-[3%] left-[5%] right-[2%] hidden border-t border-white/60 pt-5 text-sm text-white md:flex md:items-center md:justify-between">
-              <p class="!text-[#FFFFFF]">Trichology Expertise</p>
-              <p class="!text-[#FFFFFF]">Bringing Professional Hair Care Closer to You</p>
+              <p class="mt-3 max-w-[300px] text-[11px] leading-[16px] text-[#201719]">
+                Activates Hair Follicles | Boosts Blood Circulation | Supports Cell Renewal | Strengthens Hair Roots | Helps Control DHT| Extends Hair Growth Phase| Supports Hair Regrowth
+              </p>
+              <!-- <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
+                    <p>Activates Hair Follicles</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Boosts Blood Circulation</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Supports Cell Renewal</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Strengthens Hair Roots</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Helps Control DHT</p>
+                  </li>
+                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Extends Hair Growth Phase</p>
+                  </li>
+                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Supports Hair Regrowth</p>
+                  </li>
+                </ul> -->
             </div>
 
           </div>
         </div>
+
       </div>
+    </section>
 
-      <!-- Banner 2 -->
-      <div class="swiper-slide">
-        <picture>
-          <source
-            media="(max-width: 767px)"
-            srcset="./src/images/injectable_Banner-mob-02.webp"
-          />
-          <img
-            src="./src/images/injectable Banner-desc-02.webp"
-            alt="VCare treatment banner"
-            class="block h-auto w-full object-cover"
-          />
-        </picture>
+    <!-- ================= FOLLISIX KIT SECTION ================= -->
+    <section id="kit" class="relative -mt-10 overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE] px-5 pb-12 pt-[88px] md:px-10 lg:px-14">
+
+      <!-- Background Stripes -->
+      <div class="pointer-events-none absolute inset-0 opacity-[0.13]"></div>
+
+      <div class="relative z-10 mx-auto max-w-[1600px]">
+
+        <!-- Section Heading -->
+        <div class="mb-5">
+          <h2 class="text-2xl  !text-start font-semibold leading-tight !text-white md:text-3xl">
+            What’s Inside Your Hair Care Kit<br> Unbottling the Science
+          </h2>
+          <p class="!text-white mt-4">Before You Buy, Discover What’s Inside?</p>
+        </div>
+
+        <!-- Product Cards -->
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:h-[819px]">
+
+          <!-- CARD 1: SHAMPOO -->
+          <div class="flip-card group w-full text-left" role="button" tabindex="0"
+               aria-label="Flip Follisix Shampoo card" aria-pressed="false">
+            <div class="flip-card-inner">
+
+              <!-- FRONT -->
+              <div class="flip-card-front">
+                <div class="">
+                  <img src="./src/images/Frame%2028272.png" alt="Follisix Shampoo"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h4 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h4>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
+                </div>
+
+                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+
+                <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
+                    <p>Sodium Hyaluronate, Hydrolyzed Glycosaminoglycans, Betaine, Panthenol</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Ceramides (EOP, NS, NP, AS, AP)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Hydrolyzed Rice Protein</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Calendula Officinalis, Chamomile Oil, Laminaria Digitata, Phyllanthus Emblica</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Rosmarinus Officinalis (Rosemary) Extract</p>
+                  </li>
+                </ul>
+
+                <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
+              </div>
+
+              <!-- BACK -->
+              <div class="flip-card-back">
+                <div class="">
+                  <img src="./src/images/Frame%2028272.png" alt="Follisix Shampoo"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-4">
+                  <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
+                </div>
+                <div class="flex h-full flex-col  p-6">
+
+                  <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Hydration and moisture retention</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Barrier repair</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Keratin reinforcement and hair strengthening</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Circulation and scalp vitality</p>
+                    </li>
+                  </ul>
+
+                  <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- CARD 2: ANAGENIX -->
+          <div class="flip-card group w-full text-left" role="button" tabindex="0"
+               aria-label="Flip Anagenix Hair Lotion card" aria-pressed="false">
+            <div class="flip-card-inner">
+
+              <!-- FRONT -->
+              <div class="flip-card-front">
+                <div class="">
+                  <img src="./src/images/Anagenix%20Hair%20Lotion.png" alt="Anagenix Hair Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h4 class=" !text-start">Anagenix Hair Lotion with applicator</h4>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white mb-[26px]">75 ml</span>
+                </div>
+
+                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+
+                <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
+                    <p>Capsicum Frutescens</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>N-acetyl-L-tyrosine, Glycine, Lysine, Histidine, Arginine, Aspartic Acid</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Larix Europaea + Camellia Sinensis Extract (Redensyl)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Panthenol</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Kigelia Africana, Salvia Sclarea, Cinnamomum Zeylanicum, Ginkgo Biloba (Kapilarine complex)</p>
+                  </li>
+                </ul>
+
+                <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
+              </div>
+
+              <!-- BACK -->
+              <div class="flip-card-back ">
+                <div class="">
+                  <img src="./src/images/Anagenix%20Hair%20Lotion.png" alt="Anagenix Hair Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Anagenix Hair Lotion with applicator</h3>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">75 ml</span>
+                </div>
+                <div class="flex h-full flex-col justify-center p-6">
+
+                  <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Hydration and moisture retention</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Barrier repair</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Keratin reinforcement and hair strengthening</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Circulation and scalp vitality</p>
+                    </li>
+                  </ul>
+
+                  <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- CARD 3: DAY CARE LOTION -->
+          <div class="flip-card group w-full text-left" role="button" tabindex="0"
+               aria-label="Flip Day Care Lotion card" aria-pressed="false">
+            <div class="flip-card-inner">
+
+              <!-- FRONT -->
+              <div class="flip-card-front">
+                <div class="">
+                  <img src="./src/images/Day%20Care%20Lotion1.png" alt="Day Care Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h4 class="text-[17px] font-semibold leading-tight text-[#201719]">Day Care Lotion</h4>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">50 ml</span>
+                </div>
+
+                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+
+                <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
+                    <p>Copper Tripeptide-1</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Sodium Hyaluronate Crosspolymer, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Hydrolyzed Glycosaminoglycans, Betaine, Trehalose</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Black Rice Ferment Filtrate</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Glycine, Panthenol</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Biotinoyl Tripeptide-1</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Larix Europaea + Camellia Sinensis Extract (Redensyl)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Panax Ginseng Extract (ginseng exosomes)</p>
+                  </li>
+                </ul>
+
+                <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
+              </div>
+
+              <!-- BACK -->
+              <div class="flip-card-back">
+                <div class="">
+                  <img src="./src/images/Day%20Care%20Lotion1.png" alt="Day Care Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Day Care Lotion</h3>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">50 ml</span>
+                </div>
+                <div class="flex h-full flex-col justify-center p-6">
+
+                  <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Hydration and moisture retention</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Barrier repair</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Keratin reinforcement and hair strengthening</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Circulation and scalp vitality</p>
+                    </li>
+                  </ul>
+
+                  <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- CARD 4: NIGHT CARE LOTION -->
+          <div class="flip-card group w-full text-left" role="button" tabindex="0"
+               aria-label="Flip Night Care Lotion card" aria-pressed="false">
+            <div class="flip-card-inner">
+
+              <!-- FRONT -->
+              <div class="flip-card-front">
+                <div class="">
+                  <img src="./src/images/Night%20Care%20Lotion.png" alt="Night Care Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h4 class="text-[17px] font-semibold leading-tight text-[#201719]">Night Care Lotion with applicator</h4>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white mb-[26px]">75 ml</span>
+                </div>
+
+                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+
+                <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-2">
+                    <p>Biotinoyl Tripeptide-1, sh-Oligopeptide-1 & -2, sh-Polypeptide-1, -9 & -11, Bacillus / Folic Acid Ferment Filtrate Extract (Bioplacenta)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Acetyl Tetrapeptide-3 + Trifolium Pratense (Red Clover) Extract (Capixyl)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
+                    <p>Sodium Hyaluronate</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Pyridoxine HCl (Vitamin B6), Calcium Pantothenate (Vitamin B5 precursor)</p>
+                  </li>
+                  <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                    <p>Biotinoyl Tripeptide-1, Apigenin, Oleanolic Acid (SpecKare BT1HG)</p>
+                  </li>
+                </ul>
+
+                <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
+              </div>
+
+              <!-- BACK -->
+              <div class="flip-card-back">
+                <div class="">
+                  <img src="./src/images/Night%20Care%20Lotion.png" alt="Night Care Lotion"
+                       class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="flex items-center justify-between gap-2 mt-6">
+                  <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Night Care Lotion with applicator</h3>
+                  <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">75 ml</span>
+                </div>
+                <div class="flex h-full flex-col justify-center p-6">
+
+                  <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Hydration and moisture retention</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Barrier repair</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Keratin reinforcement and hair strengthening</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Circulation and scalp vitality</p>
+                    </li>
+                  </ul>
+
+                  <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Footer Text -->
+        <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm mb-12 mt-[156px]">
+          We Believe in Science, Transparency, and Informed Choices.
+        </p>
+
       </div>
-
-    </div>
-
-    <!-- Previous Arrow -->
-    <button
-      type="button"
-      class="bannerPrev absolute left-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:left-6 md:h-11 md:w-11"
-      aria-label="Previous banner"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24" fill="none"
-        stroke="#FFFFFF" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round"
-        class="h-5 w-5">
-        <path d="M15 18l-6-6 6-6"/>
-      </svg>
-    </button>
-
-    <!-- Next Arrow -->
-    <button
-      type="button"
-      class="bannerNext absolute right-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:right-6 md:h-11 md:w-11"
-      aria-label="Next banner"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24" fill="none"
-        stroke="#FFFFFF" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round"
-        class="h-5 w-5">
-        <path d="M9 18l6-6-6-6"/>
-      </svg>
-    </button>
-
-    <!-- Pagination -->
-    <div class="bannerPagination absolute bottom-3 left-0 z-20 flex w-full justify-center"></div>
-
-  </div>
-</section>
+    </section>
 
 
-    
+    <section class="relative z-10 -mt-12 w-full rounded-t-[40px] bg-white py-10 md:py-12">
+      <div class="mx-auto w-full max-w-[1600px] px-5 md:px-10">
 
-<section class="relative z-10 w-full rounded-b-[40px] bg-white ">
-  <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
+        <!-- Heading -->
+        <div class="text-center">
+          <h2 class="text-2xl font-semibold leading-tight text-[#111111] md:text-[40px]">
+            Is Follisix Suitable for Your Type of Hair Loss?
+          </h2>
 
-    <div class="overflow-hidden bg-white ">
-      <div class="grid grid-cols-1 items-center md:grid-cols-2">
+          <p class="mt-4 text-sm text-[#201719] md:text-base">
+            You can consider Follisix Home Care if you experience any of the hair loss shown below.
+          </p>
+        </div>
 
-        <!-- LEFT: kit image -->
-        <div class="p-4 md:py-10 md:pl-10 md:pr-10 mt-20">
-          <div class="flex items-center justify-center overflow-hidden rounded-md bg-[#FFE1A2] ">
-            <img
-              src="./src/images/Follisix 2.png"
-              alt="Follisix Hair Care Kit"
-              class="h-full w-full object-cover"
-            />
+        <!-- Gender Toggle -->
+        <div class="mt-7 flex justify-center">
+          <div id="genderToggle"
+            class="inline-flex overflow-hidden rounded-md bg-[#F1F1F1]">
+
+            <button type="button" data-gender="male"
+              class="gender-btn bg-[#0A2947] px-8 py-3 text-sm font-medium text-white transition">
+              Male
+            </button>
+
+            <button type="button" data-gender="female"
+              class="gender-btn px-8 py-3 text-sm font-medium text-[#0A2947] transition">
+              Female
+            </button>
+
           </div>
         </div>
 
-        <!-- RIGHT: text, with dashed divider on desktop -->
-        <div class="flex flex-col justify-center px-5 py-8 md:border-l md:border-dashed md:border-[#201719]/60 md:px-[76px] md:py-10  ">
-          <p class="text-[11px] font-medium text-[#201719]">
-            Follisix Hair Care Kit
+        <!-- Cards Slider -->
+        <div id="stageTrack"
+          class="mt-9 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-1 md:gap-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden  ">
+        </div>
+
+        <!-- Slider Arrows -->
+        <div class="mt-7 flex justify-center gap-2">
+
+          <button id="stagePrev" type="button" aria-label="Previous"
+            class="flex h-8 w-8 items-center justify-center rounded-full border border-[#777] text-[#555] transition hover:bg-[#0A2947] hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+
+          <button id="stageNext" type="button" aria-label="Next"
+            class="flex h-8 w-8 items-center justify-center rounded-full border border-[#777] text-[#555] transition hover:bg-[#0A2947] hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+
+        </div>
+
+        <!-- Disclaimer -->
+        <p class="mx-auto mt-8 max-w-[1236px] rounded-md border border-[#BDBDBD] bg-[#F4F4F4] px-4 py-4 text-center text-sm leading-relaxed !text-[#585858] md:text-base">
+          If you experience severe hair loss or have hair and scalp concerns different from those shown above, please consult our doctors before using Follisix.
+        </p>
+
+      </div>
+    </section>
+
+
+    <section class="w-full bg-[#F2F2F2] py-12">
+      <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
+
+        <h2 class="!text-start text-3xl font-semibold text-[#201719]">How to use</h2>
+        <span class="mt-3 block text-xs !text-[#44383A] md:text-sm">
+          Select a day to know which bottles to use in the morning and at night.
+        </span>
+
+        <!-- Day selector -->
+        <div id="dayButtons" class="mt-5 flex flex-wrap gap-3" role="tablist" aria-label="Choose a day"></div>
+
+        <!-- Morning / Night panels -->
+        <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+
+          <!-- Morning -->
+          <div class="rounded-lg bg-[#FFFFFF] p-4">
+            <h4 class="flex items-center gap-2 text-[17px] font-semibold text-[#201719]">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+              </svg>
+              Morning
+            </h4>
+            <p class="mb-4 mt-2 text-xs text-[#44383A]">Start your morning with the recommended haircare products.</p>
+            <div id="morningGrid" class="grid grid-cols-4 gap-2"></div>
+          </div>
+
+          <!-- Night -->
+          <div class="rounded-lg bg-[#FFFFFF] p-4">
+            <h4 class="flex items-center gap-2 text-[17px] font-semibold text-[#201719]">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+              </svg>
+              Night
+            </h4>
+            <p class="mb-4 mt-2 text-xs text-[#44383A]">Apply your recommended products before bedtime to maintain your haircare routine.</p>
+            <div id="nightGrid" class="grid grid-cols-4 gap-2"></div>
+          </div>
+
+        </div>
+
+        <!-- Routine table -->
+        <div class="mt-6 overflow-x-auto rounded-lg border border-[#E2D3D0]">
+          <div class="min-w-[560px]">
+            <div class="grid grid-cols-[110px_1fr_1fr] bg-[#FFFFFF] px-4 py-4 text-sm font-semibold text-[#201719] md:grid-cols-[140px_1fr_1fr]">
+              <h4>Day</h4>
+              <h4 class="font-medium">Morning application</h4>
+              <h4 class="font-medium">Night application</h4>
+            </div>
+            <div id="tableBody"></div>
+          </div>
+        </div>
+
+        <!-- Note -->
+        <div class="mt-6 rounded-md border border-[#6F9BC4] bg-[#D3E3F2] px-4 py-3 text-xs text-[#201719]">
+          <p class="!font-semibold !text-[#0A2947]">After Day 7, restart the routine from Day 2 and continue the cycle.</p>
+          <p class="mt-1 text-[#44383A]">
+            If you experience severe hair loss or have hair and scalp concerns different from those shown above,
+            please consult our doctors before using Follisix.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- HOME CARE SECTION -->
+
+    <!-- OUTER GRADIENT WRAPPER -->
+    <div class="w-full overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE]">
+
+      <!-- ================= HOME CARE WHITE SECTION ================= -->
+      <section class="relative z-10 w-full rounded-b-[32px] bg-white">
+
+        <div class="mx-auto max-w-[1600px] px-5 py-10 md:px-10 md:py-12 lg:px-12 lg:py-14">
+
+          <!-- TOP CONTENT -->
+          <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+
+            <!-- LEFT CONTENT -->
+            <div>
+
+              <p class="mb-1 text-xs font-medium !text-[#585858] md:text-sm">
+                How to Get Started?
+              </p>
+
+              <h2 class="max-w-[81%] leading-[1.2] !text-start text-[#111111] md:text-[30px]">
+               Watch our experts explain how the kit works and how to use it effectively for the best results.
+              </h2>
+
+              <!-- BULLET POINTS -->
+              <ul class="mt-3 space-y-2">
+
+                <li class="flex items-center gap-2 text-xs md:text-sm">
+                  <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+                  <p class="!text-[#585858]">
+                    How to follow the 7-day routine?
+                  </p>
+                </li>
+
+                <li class="flex items-center gap-2 text-xs md:text-sm">
+                  <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+                  <p class="!text-[#585858]">
+                    How long does it take to see results?
+                  </p>
+                </li>
+
+                <li class="flex items-center gap-2 text-xs md:text-sm">
+                  <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+                  <p class="!text-[#585858]">
+                    When does hair loss need medical attention?
+                  </p>
+                </li>
+
+              </ul>
+
+            </div>
+
+            <!-- RIGHT VIDEO -->
+            <div class="w-full">
+
+              <div class="flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-[#F2F2F2]">
+
+                <span class="text-sm font-medium text-black">
+                  Video
+                </span>
+
+                <!-- Replace with your video iframe -->
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- ================= WHY CHOOSE SECTION ================= -->
+          <div class="mt-10 md:mt-12">
+
+            <h2 class="text-center text-xl font-semibold text-[#202020] md:text-[25px]">
+              Why Choose VCare’s Home Treatment Kit ?
+            </h2>
+
+            <!-- FEATURES -->
+            <div class="mt-8 grid grid-cols-2 gap-x-4 gap-y-7 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
+
+              <!-- FEATURE 1 -->
+              <div class="text-center">
+
+                <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">
+                  Backed by 23 years of Expertise
+                </h4>
+
+                <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]  pt-[34px]">
+                  Developed with years of expertise in hair and scalp care.
+                </p>
+
+              </div>
+
+
+              <!-- FEATURE 2 -->
+              <div class="text-center">
+
+                <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">
+                  In-House R&amp;D
+                </h4>
+
+                <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444] pt-[34px]">
+                  Formulated by our dedicated research and development team.
+                </p>
+
+              </div>
+
+
+              <!-- FEATURE 3 -->
+              <div class="text-center">
+
+                <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">
+                  Certified<br class="hidden lg:block"> Manufacturing
+                </h4>
+
+                <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">
+                  Manufactured in our ISO 9001 and GMP-certified facilities.
+                </p>
+
+              </div>
+
+
+              <!-- FEATURE 4 -->
+              <div class="text-center">
+
+                <h4 class="text-sm font-medium leading-snug text-[#151515] md:text-base">
+                  Science-Backed<br class="hidden lg:block"> Formulations
+                </h4>
+
+                <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">
+                  Developed through advanced research in cosmetics and nutraceuticals.
+                </p>
+
+              </div>
+
+
+              <!-- FEATURE 5 -->
+              <div class="text-center">
+
+                <h4 class="text-sm font-medium leading-snug text-[#151515] md:text-base">
+                  Focus on Quality &amp;<br class="hidden lg:block"> Safety
+                </h4>
+
+                <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">
+                  Formulated with a focus on quality, safety and evolving hair care needs.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ================= BOTTOM CTA SECTION ================= -->
+      <section id="book" class="relative w-full">
+
+        <div class="flex flex-col items-center justify-center px-5 py-8 text-center md:py-10 mt-[64px] mb-[64px]">
+
+          <h4 class="pt-2 text-base !text-white md:text-xl">
+            ANOTHER DAY OF
+          </h4>
+
+          <h2 class="pt-2 text-3xl font-semibold !text-white md:text-[40px]">
+            WORRYING?
+          </h2>
+
+          <h3 class="pt-2 text-xl !text-white md:text-[30px]">
+            OR DAY ONE OF CARING?
+          </h3>
+
+          <p class="pt-2 text-sm !text-white md:text-base">
+            Begin your hair care journey with Follisix.
           </p>
 
-          <h1 class="mt-3 text-2xl font-bold uppercase leading-tight text-[#201719] md:text-[32px] md:leading-[40px]">
-            Clinical Hair Care.<br class="hidden md:block" />
-            Now in Your Home.
-          </h1>
-
-          <p class="mt-3 max-w-[300px] text-[11px] leading-[16px] text-[#201719]">
-            Hair Fall Control | Scalp Calming | Irritation Relief | Regrowth Support
-          </p>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ================= FOLLISIX KIT SECTION (FIXED) ================= -->
-
-
-<section class="relative -mt-10 overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE] px-5 pb-12 pt-[88px] md:px-10 lg:px-14">
-
-  <!-- Background Stripes -->
-  <div class="pointer-events-none absolute inset-0 opacity-[0.13]"
-      >
-  </div>
-
-  <div class="relative z-10 mx-auto max-w-[1600px]">
-
-    <!-- Section Heading -->
-    <div class="mb-5">
-      <h2 class="text-2xl  !text-start font-semibold leading-tight !text-white md:text-3xl">
-        What’s Inside Your Hair Care Kit<br> Unbottling the Science
-      </h2>
-      <p class="!text-white mt-4">Before You Buy, Discover What’s Inside?</p>
-     
-    </div>
-
-    <!-- Product Cards -->
-    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 h-[819px]">
-
-      <!-- CARD 1: SHAMPOO -->
-      <div class="flip-card group w-full text-left" role="button" tabindex="0"
-           aria-label="Flip Follisix Shampoo card" aria-pressed="false">
-        <div class="flip-card-inner">
-
-          <!-- FRONT -->
-          <div class="flip-card-front">
-            <div class="">
-              <img src="./src/images/Frame 28272.png" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-
-            <h5 class=" mt-2 !text-bold  text-[#201719]">Ingredients</h5>
-
-            <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
-               <p>Sodium Hyaluronate, Hydrolyzed Glycosaminoglycans, Betaine, Panthenol</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p >Ceramides (EOP, NS, NP, AS, AP)</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p>Hydrolyzed Rice Protein</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Calendula Officinalis, Chamomile Oil, Laminaria Digitata, Phyllanthus Emblica</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Rosmarinus Officinalis (Rosemary) Extract</p>
-              </li>
-            </ul>
-
-            <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
-          </div>
-
-          <!-- BACK -->
-          <div class="flip-card-back">
-             <div class="">
-              <img src="./src/images/Frame 28272.png" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-              <div class="flex items-center justify-between gap-2 mt-4">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-            <div class="flex h-full flex-col  p-6">
-           
-              <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                 <p>Hydration and moisture retention</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Barrier repair</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Keratin reinforcement and hair strengthening</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Circulation and scalp vitality</p>
-                </li>
-              </ul>
-
-              <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
-            </div>
-          </div>
+          <!-- CTA BUTTON -->
+          <a href="#book" class="flex items-center gap-3 rounded-md !bg-[#ffffff] px-4 py-3 text-[15px] !text-black  transition-colors hover:bg-[#062C65] mt-4">
+            Book Free Consultation
+            <span class="grid h-5 w-5 place-items-center rounded bg-[#b9d84a]">
+              <img src="./src/images/leftarrw.svg" alt="">
+            </span>
+          </a>
 
         </div>
-      </div>
 
+      </section>
 
-      <!-- CARD 2: ANAGENIX -->
-      <div class="flip-card group w-full text-left" role="button" tabindex="0"
-           aria-label="Flip Follisix Shampoo card" aria-pressed="false">
-        <div class="flip-card-inner">
+    </div>
+    <!-- ================= END SECTION ================= -->
 
-          <!-- FRONT -->
-          <div class="flip-card-front">
-            <div class="">
-              <img src="./src/images/Frame 28272.png" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
+    <!-- FAQ OUTER BACKGROUND -->
+    <div id="faqs" class="w-full bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE]">
 
-            <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
+      <!-- FAQ SECTION -->
+      <section class="relative w-full !rounded-t-[45px] !rounded-b-none bg-white px-5 py-12 md:px-10 md:py-16 lg:px-[75px] lg:py-[70px]">
 
-            <h5 class=" mt-2 !text-bold  text-[#201719]">Ingredients</h5>
+        <div class="mx-auto grid max-w-[1600px] grid-cols-1 gap-8 md:grid-cols-[0.85fr_1.5fr] md:gap-12">
 
-            <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
-               <p>Sodium Hyaluronate, Hydrolyzed Glycosaminoglycans, Betaine, Panthenol</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p >Ceramides (EOP, NS, NP, AS, AP)</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p>Hydrolyzed Rice Protein</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Calendula Officinalis, Chamomile Oil, Laminaria Digitata, Phyllanthus Emblica</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Rosmarinus Officinalis (Rosemary) Extract</p>
-              </li>
-            </ul>
+          <!-- LEFT CONTENT -->
+          <div>
+            <p class="mb-3 text-sm text-[#585858]">
+              FAQs
+            </p>
 
-            <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
+            <h2 class="max-w-[500px] !text-start font-semibold leading-tight text-[#202020] md:text-[36px]">
+              Frequently asked questions about Follisix
+            </h2>
           </div>
 
-          <!-- BACK -->
-          <div class="flip-card-back ">
-             <div class="">
-              <img src="./src/images/follisix-shampoo.webp" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
+          <!-- RIGHT FAQ -->
+          <div class="space-y-2">
 
-            <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-            <div class="flex h-full flex-col justify-center p-6">
-            
-              <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                 <p>Hydration and moisture retention</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Barrier repair</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Keratin reinforcement and hair strengthening</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Circulation and scalp vitality</p>
-                </li>
-              </ul>
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                What makes Follisix different from other hair fall control products?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="px-5 pb-4 text-sm leading-relaxed text-[#585858]">
+                Follisix is designed as a structured home hair care routine.
+              </div>
+            </details>
 
-              <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
-            </div>
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Can Follisix support hair regrowth along with hair fall control?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-[#585858]">
+                Follisix supports a consistent hair care routine.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Why does Follisix follow a 7-day hair care routine?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-[#585858]">
+                The routine provides a structured approach to home hair care.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Is Follisix only for people experiencing excessive hair fall?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-[#585858]">
+                Suitability depends on individual hair and scalp concerns.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Can Follisix replace clinical hair fall treatments?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-[#585858]">
+                Follisix should not be considered a replacement for prescribed clinical treatments.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                How long will one Follisix HomeCare Kit last?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Is Follisix suitable for age-related hair thinning?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Can I continue using my regular hair styling products?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Do I get expert guidance on how to use the Follisix Kit?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+            </details>
+
+            <details class="group overflow-hidden rounded-xl border border-[#E2E2E2] bg-[#F1F1F1]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-medium text-[#202020] md:px-5 md:text-base [&::-webkit-details-marker]:hidden">
+                Can I use Follisix alongside hair growth supplements?
+                <svg class="h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+            </details>
+
           </div>
 
         </div>
-      </div>
 
-
-      <!-- CARD 3: DAY CARE LOTION -->
-     <div class="flip-card group w-full text-left" role="button" tabindex="0"
-           aria-label="Flip Follisix Shampoo card" aria-pressed="false">
-        <div class="flip-card-inner">
-
-          <!-- FRONT -->
-          <div class="flip-card-front">
-            <div class="">
-              <img src="./src/images/Frame 28272.png" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-
-            <h5 class=" mt-2 !text-bold  text-[#201719]">Ingredients</h5>
-
-            <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
-               <p>Sodium Hyaluronate, Hydrolyzed Glycosaminoglycans, Betaine, Panthenol</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p >Ceramides (EOP, NS, NP, AS, AP)</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p>Hydrolyzed Rice Protein</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Calendula Officinalis, Chamomile Oil, Laminaria Digitata, Phyllanthus Emblica</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Rosmarinus Officinalis (Rosemary) Extract</p>
-              </li>
-            </ul>
-
-            <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
-          </div>
-
-          <!-- BACK -->
-          <div class="flip-card-back">
-             <div class="">
-              <img src="./src/images/follisix-shampoo.webp" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-             <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-            <div class="flex h-full flex-col justify-center p-6">
-           
-              <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                 <p>Hydration and moisture retention</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Barrier repair</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Keratin reinforcement and hair strengthening</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Circulation and scalp vitality</p>
-                </li>
-              </ul>
-
-              <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-
-      <!-- CARD 4: NIGHT CARE LOTION -->
-      <div class="flip-card group w-full text-left" role="button" tabindex="0"
-           aria-label="Flip Follisix Shampoo card" aria-pressed="false">
-        <div class="flip-card-inner">
-
-          <!-- FRONT -->
-          <div class="flip-card-front">
-            <div class="">
-              <img src="./src/images/Frame 28272.png" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-
-            <h5 class=" mt-2 !text-bold  text-[#201719]">Ingredients</h5>
-
-            <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-2">
-               <p>Sodium Hyaluronate, Hydrolyzed Glycosaminoglycans, Betaine, Panthenol</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p >Ceramides (EOP, NS, NP, AS, AP)</p> 
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-8">
-               <p>Hydrolyzed Rice Protein</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Calendula Officinalis, Chamomile Oil, Laminaria Digitata, Phyllanthus Emblica</p>
-              </li>
-              <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                <p>Rosmarinus Officinalis (Rosemary) Extract</p>
-              </li>
-            </ul>
-
-            <span class="mt-auto pt-3 text-center text-[14px] font-medium !text-[#062C65]">Tap to see benefits</span>
-          </div>
-
-          <!-- BACK -->
-          <div class="flip-card-back">
-             <div class="">
-              <img src="./src/images/follisix-shampoo.webp" alt="Follisix Shampoo"
-                   class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
-            </div>
-
-             <div class="flex items-center justify-between gap-2 mt-6">
-              <h3 class="text-[17px] font-semibold leading-tight text-[#201719]">Follisix Shampoo</h3>
-              <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
-            </div>
-            <div class="flex h-full flex-col justify-center p-6">
-           
-              <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                 <p>Hydration and moisture retention</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Barrier repair</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Keratin reinforcement and hair strengthening</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
-                </li>
-                <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                  <p>Circulation and scalp vitality</p>
-                </li>
-              </ul>
-
-              <span class="mt-auto pt-5 text-center text-[14px] !text-[#062C65]">Tap to see ingredients</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
+      </section>
 
     </div>
 
-    <!-- Footer Text -->
-    <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm">
-      We Believe in Science, Transparency, and Informed Choices.
-    </p>
 
-  </div>
-</section>
+    <!-- ================= SCRIPTS ================= -->
 
-<!-- <section class="relative z-10 -mt-10 w-full rounded-t-[40px] bg-white py-12 md:py-16">
-  <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
+    <!-- Swiper JS (the CSS was loaded but the script was missing) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
-    <!-- Heading -->
-    <!-- <div class="text-center">
-      <h2 class="text-2xl font-semibold text-[#201719] md:text-[40px] md:leading-tight">
-        Is Follisix Suitable for Your Type of Hair Loss?
-      </h2>
-      <p class="mt-4 text-sm text-[#201719]">
-        You can consider Follisix Home Care if you experience any of the hair loss shown below.
-      </p>
-    </div> -->
-
-   
-    <div class="mt-6 flex justify-center">
-      <div id="genderToggle" class="inline-flex overflow-hidden rounded-md bg-[#F1F1F1]" role="group" aria-label="Choose gender">
-        <button type="button" data-gender="male" aria-pressed="true"
-          class="gender-btn px-7 py-3 text-sm font-medium transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b5d214]">
-          Male
-        </button>
-        <button type="button" data-gender="female" aria-pressed="false"
-          class="gender-btn px-7 py-3 text-sm font-medium transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b5d214]">
-          Female
-        </button>
-      </div>
-    </div>
-
-
-    <div id="stageTrack"
-      class="mt-6 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-    </div>
-
-    
-    <div class="mt-6 flex justify-center gap-3">
-      <button id="stagePrev" type="button" aria-label="Previous"
-        class="flex h-8 w-8 items-center justify-center rounded-full border border-[#201719] text-[#201719] transition hover:bg-[#201719] hover:text-white disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#201719]">
-        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-      </button>
-      <button id="stageNext" type="button" aria-label="Next"
-        class="flex h-8 w-8 items-center justify-center rounded-full border border-[#201719] text-[#201719] transition hover:bg-[#201719] hover:text-white disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#201719]">
-        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-      </button>
-    </div>
-
-
-    <div class="mx-auto mt-8 max-w-[1236px] rounded-md border border-[#C9C9C9] bg-[#F4F4F4] px-4 py-4 text-center text-sm text-[#1E405C]">
-      If you experience severe hair loss or have hair and scalp concerns different from those shown above, please consult our doctors before using Follisix
-    </div>
-
-  </div>
-</section> 
-
-
-
-
-<section class="w-full bg-[#FFFFF] py-12">
-  <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
-
-    <h2 class="!text-start text-3xl font-semibold text-[#201719]">How to use</h2>
-    <span class="mt-3 block text-xs !text-[#44383A] md:text-sm">
-      Choose a day to light up the bottles you use that morning and night.
-    </span>
-
-    <!-- Day selector -->
-    <div id="dayButtons" class="mt-5 flex flex-wrap gap-3" role="tablist" aria-label="Choose a day"></div>
-
-    <!-- Morning / Night panels -->
-    <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-
-      <!-- Morning -->
-      <div class="rounded-lg bg-[#FFFFF] p-4">
-        <h4 class="flex items-center gap-2 text-[17px] font-semibold text-[#201719]">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
-          </svg>
-          Morning
-        </h4>
-        <p class="mb-4 mt-2 text-xs text-[#44383A]">Start your morning with the recommended haircare products.</p>
-        <div id="morningGrid" class="grid grid-cols-4 gap-2"></div>
-      </div>
-
-      <!-- Night -->
-      <div class="rounded-lg bg-[#FFFFF] p-4">
-        <h4 class="flex items-center gap-2 text-[17px] font-semibold text-[#201719]">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
-          </svg>
-          Night
-        </h4>
-        <p class="mb-4 mt-2 text-xs text-[#44383A]">Apply your recommended products before bedtime to maintain your haircare routine.</p>
-        <div id="nightGrid" class="grid grid-cols-4 gap-2"></div>
-      </div>
-
-    </div>
-
-    <!-- Routine table -->
-    <div class="mt-6 overflow-x-auto rounded-lg border border-[#E2D3D0]">
-      <div class="min-w-[560px]">
-        <div class="grid grid-cols-[110px_1fr_1fr] bg-[#FFFFF] px-4 py-4 text-sm font-semibold text-[#201719] md:grid-cols-[140px_1fr_1fr]">
-          <h4>Day</h4>
-          <h4 class="font-medium">Morning application</h4>
-          <h4 class="font-medium">Night application</h4>
-        </div>
-        <div id="tableBody"></div>
-      </div>
-    </div>
-
-    <!-- Note -->
-    <div class="mt-6 rounded-md border border-[#6F9BC4] bg-[#D3E3F2] px-4 py-3 text-xs text-[#201719]">
-      <p class="!font-semibold !text-[#0A2947]">After Day 7, restart the routine from Day 2 and continue the cycle.</p>
-      <p class="mt-1 text-[#44383A]">
-        If you experience severe hair loss or have hair and scalp concerns different from those shown above,
-        please consult our doctors before using Follisix.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- Paste the same <script> block from the previous message here, unchanged -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
- 
-
-
->
-
-
-
-
-
-
-
-
-
-
-
-    <!-- ================= REACT ================= -->
+    <!-- REACT -->
     <script type="module" src="/src/main.jsx"></script>
 
-    
-<script>
-  document.querySelectorAll('.flip-card').forEach(function (card) {
-    function toggle() {
-      var flipped = card.classList.toggle('is-flipped');
-      card.setAttribute('aria-pressed', flipped);
-    }
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        toggle();
-      }
-    });
-  });
-</script>
+    <!-- Banner slider init -->
+    <!-- <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var el = document.querySelector(".bannerSwiper");
+        if (!el || el.swiper || typeof Swiper === "undefined") return;
 
-
-<script>
-  (function () {
-    // ---- DATA ----------------------------------------------------------
-    var PRODUCTS = [
-      { id: 'shampoo',  label: 'Shampoo',              tableName: 'Follisix Shampoo',     img: './src/images/follisix-shampoo.webp' },
-      { id: 'anagenix', label: 'Anagenix Hair Lotion', tableName: 'Anagenix Hair Lotion', img: './src/images/Anagenix Hair Lotion.png' },
-      { id: 'day',      label: 'Day Care Lotion',      tableName: 'Day Care Lotion',      img: './src/images/Day Care Lotion.png' },
-      { id: 'night',    label: 'Night Care Lotion',    tableName: 'Night Care Lotion',    img: './src/images/Night Care Lotion.png' }
-    ];
-
-    // Day 1 to Day 7: products used in the morning (m) and at night (n)
-    var PLAN = [
-      { m: ['day'],            n: ['anagenix'] },
-      { m: ['shampoo', 'day'], n: ['night'] },
-      { m: ['day'],            n: ['night'] },
-      { m: ['day'],            n: ['anagenix'] },
-      { m: ['shampoo', 'day'], n: ['night'] },
-      { m: ['day'],            n: ['night'] },
-      { m: ['day'],            n: ['anagenix'] }
-    ];
-
-    var BOTTLE_SVG =
-      '<svg viewBox="0 0 40 56" class="h-14 w-10 text-[#D9D2D2]" fill="currentColor" aria-hidden="true">' +
-      '<rect x="14" y="0" width="12" height="8" rx="2"/>' +
-      '<path d="M10 12h20a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z"/></svg>';
-
-    var FACE = 'absolute inset-0 rounded-lg [backface-visibility:hidden] [-webkit-backface-visibility:hidden]';
-
-    var dayButtons  = document.getElementById('dayButtons');
-    var morningGrid = document.getElementById('morningGrid');
-    var nightGrid   = document.getElementById('nightGrid');
-    var tableBody   = document.getElementById('tableBody');
-
-    // ---- BUILD ---------------------------------------------------------
-    function buildTiles(grid, period) {
-      PRODUCTS.forEach(function (p) {
-        var wrap = document.createElement('div');
-        wrap.className = 'flex flex-col items-center';
-        wrap.innerHTML =
-          '<div class="tile group w-full [perspective:900px]" data-period="' + period + '" data-product="' + p.id + '">' +
-            '<div class="relative aspect-[1/1.2] transition-transform duration-[600ms] ease-[cubic-bezier(0.2,0.75,0.25,1)] motion-reduce:transition-none [transform-style:preserve-3d] group-[.is-active]:[transform:rotateY(180deg)]">' +
-
-              // FRONT: grey placeholder
-              '<div class="' + FACE + ' flex items-center justify-center border border-[#EBDCDA] bg-white/60">' + BOTTLE_SVG + '</div>' +
-
-              // BACK: product + Recommend badge
-              '<div class="' + FACE + ' flex items-center justify-center border border-[#C98A2B] bg-[#F9D88B] p-2 [transform:rotateY(180deg)]">' +
-                '<span class="absolute -top-2 left-1/2 flex h-[25px] w-[115px] -translate-x-1/2 items-center justify-center gap-1 whitespace-nowrap rounded-[13px] bg-gradient-to-br from-[#90671C] to-[#D5992E] px-2 text-[12px] text-white">' +
-                  '<img src="./src/images/tickround.svg" alt="" class="h-3 w-3 object-contain" />' +
-                  'Recommend' +
-                '</span>' +
-                '<img src="' + p.img + '" alt="' + p.label + '" class="max-h-full w-auto object-contain" />' +
-              '</div>' +
-
-            '</div>' +
-          '</div>' +
-          '<span class="mt-2 text-center text-[11px] leading-tight text-[#201719]">' + p.label + '</span>';
-        grid.appendChild(wrap);
-      });
-    }
-
-    function buildDayButtons() {
-      PLAN.forEach(function (_, i) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.setAttribute('role', 'tab');
-        b.dataset.day = i;
-        b.className = 'day-btn flex h-[60px] w-[60px] flex-col items-center justify-center rounded-full border text-[10px] font-semibold leading-[11px] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b5d214]';
-        b.innerHTML = '<span>Day</span><span>' + (i + 1) + '</span>';
-        b.addEventListener('click', function () { select(i); });
-        dayButtons.appendChild(b);
-      });
-    }
-
-    function nameList(ids) {
-      return ids.map(function (id) {
-        return PRODUCTS.filter(function (p) { return p.id === id; })[0].tableName;
-      }).join(' + ');
-    }
-
-    function buildTable() {
-      PLAN.forEach(function (d, i) {
-        var row = document.createElement('div');
-        row.dataset.day = i;
-        row.tabIndex = 0;
-        row.className = 'table-row-day grid cursor-pointer grid-cols-[110px_1fr_1fr] items-center border-t border-[#E2D3D0] px-4 py-3 text-xs text-[#201719] transition md:grid-cols-[140px_1fr_1fr]';
-        row.innerHTML =
-          '<span><span class="inline-block rounded-full bg-gradient-to-r from-[#A86412] to-[#D9962F] px-3 py-0.5 text-[10px] font-medium text-white w-[67px] h-[28px] !p-[6px_19px]">Day ' + (i + 1) + '</span></span>' +
-          '<p>' + nameList(d.m) + '</p>' +
-          '<p>' + nameList(d.n) + '</p>';
-        row.addEventListener('click', function () { select(i); });
-        row.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(i); }
+        new Swiper(".bannerSwiper", {
+          loop: true,
+          speed: 600,
+          autoplay: { delay: 5000, disableOnInteraction: false },
+          navigation: {
+            nextEl: ".bannerNext",
+            prevEl: ".bannerPrev"
+          },
+          pagination: {
+            el: ".bannerPagination",
+            clickable: true
+          }
         });
-        tableBody.appendChild(row);
       });
-    }
+    </script> -->
 
-    // ---- SELECT A DAY --------------------------------------------------
-    function select(index) {
-      var plan = PLAN[index];
+    <!-- Mobile menu toggle -->
+    <script>
+      (function () {
+        var btn = document.getElementById("menu-btn");
+        var menu = document.getElementById("mobile-menu");
+        var iconOpen = document.getElementById("icon-open");
+        var iconClose = document.getElementById("icon-close");
+        if (!btn || !menu) return;
 
-      // day pills
-      dayButtons.querySelectorAll('.day-btn').forEach(function (b) {
-        var on = Number(b.dataset.day) === index;
-        b.setAttribute('aria-selected', on);
-        b.classList.toggle('bg-gradient-to-br', on);
-        b.classList.toggle('from-[#A86412]', on);
-        b.classList.toggle('to-[#D9962F]', on);
-        b.classList.toggle('border-transparent', on);
-        b.classList.toggle('text-white', on);
-        b.classList.toggle('bg-white', !on);
-        b.classList.toggle('border-[#201719]', !on);
-        b.classList.toggle('text-[#201719]', !on);
+        function setOpen(open) {
+          menu.classList.toggle("hidden", !open);
+          iconOpen.classList.toggle("hidden", open);
+          iconClose.classList.toggle("hidden", !open);
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        }
+
+        btn.addEventListener("click", function () {
+          setOpen(btn.getAttribute("aria-expanded") !== "true");
+        });
+
+        menu.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", function () { setOpen(false); });
+        });
+      })();
+    </script>
+
+    <!-- Flip cards -->
+    <script>
+      document.querySelectorAll('.flip-card').forEach(function (card) {
+        function toggle() {
+          var flipped = card.classList.toggle('is-flipped');
+          card.setAttribute('aria-pressed', flipped);
+        }
+        card.addEventListener('click', toggle);
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggle();
+          }
+        });
       });
+    </script>
 
-      // tiles flip to the product when used that day, back to the placeholder otherwise
-      document.querySelectorAll('.tile').forEach(function (t) {
-        var list = t.dataset.period === 'm' ? plan.m : plan.n;
-        t.classList.toggle('is-active', list.indexOf(t.dataset.product) !== -1);
+    <!-- 7-day routine -->
+    <script>
+      (function () {
+        // ---- DATA ----------------------------------------------------------
+        var PRODUCTS = [
+          { id: 'shampoo',  label: 'Shampoo',              tableName: 'Follisix Shampoo',     img: './src/images/follisix-shampoo.webp' },
+          { id: 'anagenix', label: 'Anagenix Hair Lotion', tableName: 'Anagenix Hair Lotion', img: './src/images/Anagenix Hair Lotion.png' },
+          { id: 'day',      label: 'Day Care Lotion',      tableName: 'Day Care Lotion',      img: './src/images/Day Care Lotion.png' },
+          { id: 'night',    label: 'Night Care Lotion',    tableName: 'Night Care Lotion',    img: './src/images/Night Care Lotion.png' }
+        ];
+
+        // Day 1 to Day 7: products used in the morning (m) and at night (n)
+        var PLAN = [
+          { m: ['day'],            n: ['anagenix'] },
+          { m: ['shampoo', 'day'], n: ['night'] },
+          { m: ['day'],            n: ['night'] },
+          { m: ['day'],            n: ['anagenix'] },
+          { m: ['shampoo', 'day'], n: ['night'] },
+          { m: ['day'],            n: ['night'] },
+          { m: ['day'],            n: ['anagenix'] }
+        ];
+
+        var BOTTLE_SVG =
+          '<svg viewBox="0 0 40 56" class="h-14 w-10 text-[#D9D2D2]" fill="currentColor" aria-hidden="true">' +
+          '<rect x="14" y="0" width="12" height="8" rx="2"/>' +
+          '<path d="M10 12h20a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z"/></svg>';
+
+        var FACE = 'absolute inset-0 rounded-lg [backface-visibility:hidden] [-webkit-backface-visibility:hidden]';
+
+        var dayButtons  = document.getElementById('dayButtons');
+        var morningGrid = document.getElementById('morningGrid');
+        var nightGrid   = document.getElementById('nightGrid');
+        var tableBody   = document.getElementById('tableBody');
+
+        // ---- BUILD ---------------------------------------------------------
+        function buildTiles(grid, period) {
+          PRODUCTS.forEach(function (p) {
+            var wrap = document.createElement('div');
+            wrap.className = 'flex flex-col items-center';
+            wrap.innerHTML =
+              '<div class="tile group w-full [perspective:900px]" data-period="' + period + '" data-product="' + p.id + '">' +
+                '<div class="relative aspect-[1/1.2] transition-transform duration-[600ms] ease-[cubic-bezier(0.2,0.75,0.25,1)] motion-reduce:transition-none [transform-style:preserve-3d] group-[.is-active]:[transform:rotateY(180deg)]">' +
+
+                  // FRONT: grey placeholder
+                  '<div class="' + FACE + ' flex items-center justify-center border border-[#EBDCDA] bg-white/60">' + BOTTLE_SVG + '</div>' +
+
+                  // BACK: product + Recommend badge
+                  '<div class="' + FACE + ' flex items-center justify-center border border-[#C98A2B] bg-[#F9D88B] p-2 [transform:rotateY(180deg)]">' +
+                    '<span class="absolute -top-2 left-1/2 flex h-[25px] w-[115px] -translate-x-1/2 items-center justify-center gap-1 whitespace-nowrap rounded-[13px] bg-gradient-to-br from-[#90671C] to-[#D5992E] px-2 text-[12px] text-white">' +
+                      '<img src="./src/images/tickround.svg" alt="" class="h-3 w-3 object-contain" />' +
+                      'Recommend' +
+                    '</span>' +
+                    '<img src="' + p.img + '" alt="' + p.label + '" class="max-h-full w-auto object-contain" />' +
+                  '</div>' +
+
+                '</div>' +
+              '</div>' +
+              '<span class="mt-2 text-center text-[11px] leading-tight text-[#201719]">' + p.label + '</span>';
+            grid.appendChild(wrap);
+          });
+        }
+
+        function buildDayButtons() {
+          PLAN.forEach(function (_, i) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('role', 'tab');
+            b.dataset.day = i;
+            b.className = 'day-btn flex h-[60px] w-[60px] flex-col items-center justify-center rounded-full border text-[10px] font-semibold leading-[11px] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b5d214]';
+            b.innerHTML = '<span>Day</span><span>' + (i + 1) + '</span>';
+            b.addEventListener('click', function () { select(i); });
+            dayButtons.appendChild(b);
+          });
+        }
+
+        function nameList(ids) {
+          return ids.map(function (id) {
+            return PRODUCTS.filter(function (p) { return p.id === id; })[0].tableName;
+          }).join(' + ');
+        }
+
+        function buildTable() {
+          PLAN.forEach(function (d, i) {
+            var row = document.createElement('div');
+            row.dataset.day = i;
+            row.tabIndex = 0;
+            row.className = 'table-row-day grid cursor-pointer grid-cols-[110px_1fr_1fr] items-center border-t border-[#E2D3D0] px-4 py-3 text-xs text-[#201719] transition md:grid-cols-[140px_1fr_1fr]';
+            row.innerHTML =
+              '<span><span class="inline-block rounded-full bg-gradient-to-r from-[#A86412] to-[#D9962F] px-3 py-0.5 text-[10px] font-medium text-white w-[67px] h-[28px] !p-[6px_19px]">Day ' + (i + 1) + '</span></span>' +
+              '<p>' + nameList(d.m) + '</p>' +
+              '<p>' + nameList(d.n) + '</p>';
+            row.addEventListener('click', function () { select(i); });
+            row.addEventListener('keydown', function (e) {
+              if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(i); }
+            });
+            tableBody.appendChild(row);
+          });
+        }
+
+        // ---- SELECT A DAY --------------------------------------------------
+        function select(index) {
+          var plan = PLAN[index];
+
+          // day pills
+          dayButtons.querySelectorAll('.day-btn').forEach(function (b) {
+            var on = Number(b.dataset.day) === index;
+            b.setAttribute('aria-selected', on);
+            b.classList.toggle('bg-gradient-to-br', on);
+            b.classList.toggle('from-[#A86412]', on);
+            b.classList.toggle('to-[#D9962F]', on);
+            b.classList.toggle('border-transparent', on);
+            b.classList.toggle('text-white', on);
+            b.classList.toggle('bg-white', !on);
+            b.classList.toggle('border-[#201719]', !on);
+            b.classList.toggle('text-[#201719]', !on);
+          });
+
+          // tiles flip to the product when used that day, back to the placeholder otherwise
+          document.querySelectorAll('.tile').forEach(function (t) {
+            var list = t.dataset.period === 'm' ? plan.m : plan.n;
+            t.classList.toggle('is-active', list.indexOf(t.dataset.product) !== -1);
+          });
+
+          // table row highlight
+          tableBody.querySelectorAll('.table-row-day').forEach(function (r) {
+            var on = Number(r.dataset.day) === index;
+            r.classList.toggle('bg-[#EAF8FF]', on);
+            r.classList.toggle('bg-[#FFFFFF]', !on);
+          });
+        }
+
+        buildDayButtons();
+        buildTiles(morningGrid, 'm');
+        buildTiles(nightGrid, 'n');
+        buildTable();
+        select(0); // Day 1 selected by default
+      })();
+    </script>
+
+    <!-- Hair stage slider -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+
+        const track = document.getElementById("stageTrack");
+        const prevBtn = document.getElementById("stagePrev");
+        const nextBtn = document.getElementById("stageNext");
+        const genderButtons = document.querySelectorAll(".gender-btn");
+
+        // Replace these image paths with your actual images.
+        const hairStages = {
+          male: [
+            { stage: "Stage 1", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 2", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 3", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 4", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 5", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 6", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
+            { stage: "Stage 7", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" }
+          ],
+
+          female: [
+            { stage: "Stage 1", type: "Female pattern hair loss", image: "./src/images/female-stage-1.webp" },
+            { stage: "Stage 2", type: "Female pattern hair loss", image: "./src/images/female-stage-2.webp" },
+            { stage: "Stage 3", type: "Female pattern hair loss", image: "./src/images/female-stage-3.webp" },
+            { stage: "Stage 4", type: "Female pattern hair loss", image: "./src/images/female-stage-4.webp" }
+          ]
+        };
+
+        let currentGender = "male";
+
+        // Render cards
+        function renderStages(gender) {
+
+          track.innerHTML = "";
+
+          hairStages[gender].forEach((item) => {
+
+            const card = document.createElement("article");
+
+            card.className =
+              "w-[82%] min-w-[82%] snap-start sm:w-[48%] sm:min-w-[48%] lg:w-[calc((100%-72px)/4)] lg:min-w-[calc((100%-72px)/4)]";
+
+            card.innerHTML = `
+              <div class="aspect-[374/426] w-full overflow-hidden rounded-xl bg-[#FFF3B0]">
+                <img
+                  src="${item.image}"
+                  alt="${item.stage} ${item.type}"
+                  loading="lazy"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+
+              <h4 class="mt-4 !text-start font-medium text-[#111111]">
+                ${item.stage}
+              </h4>
+
+              <span class="mt-2 block text-sm !text-[#585858]">
+                ${item.type}
+              </span>
+            `;
+
+            track.appendChild(card);
+          });
+
+          track.scrollLeft = 0;
+          updateArrows();
+        }
+
+        // Gender toggle
+        genderButtons.forEach((button) => {
+
+          button.addEventListener("click", function () {
+
+            currentGender = this.dataset.gender;
+
+            genderButtons.forEach((btn) => {
+
+              const active = btn.dataset.gender === currentGender;
+
+              btn.classList.toggle("bg-[#0A2947]", active);
+              btn.classList.toggle("text-white", active);
+
+              btn.classList.toggle("text-[#0A2947]", !active);
+            });
+
+            renderStages(currentGender);
+
+          });
+
+        });
+
+        // Update arrow states
+        function updateArrows() {
+
+          const maxScroll = track.scrollWidth - track.clientWidth;
+
+          prevBtn.disabled = track.scrollLeft <= 2;
+          nextBtn.disabled = track.scrollLeft >= maxScroll - 2;
+        }
+
+        // Previous
+        prevBtn.addEventListener("click", function () {
+
+          track.scrollBy({
+            left: -track.clientWidth,
+            behavior: "smooth"
+          });
+
+        });
+
+        // Next
+        nextBtn.addEventListener("click", function () {
+
+          track.scrollBy({
+            left: track.clientWidth,
+            behavior: "smooth"
+          });
+
+        });
+
+        track.addEventListener("scroll", updateArrows);
+
+        window.addEventListener("resize", updateArrows);
+
+        // Initial render
+        renderStages("male");
+
       });
+    </script>
 
-      // table row highlight
-      tableBody.querySelectorAll('.table-row-day').forEach(function (r) {
-        var on = Number(r.dataset.day) === index;
-        r.classList.toggle('bg-[#EAF8FF]', on);
-        r.classList.toggle('bg-[#FFFFF]', !on);
-      });
-    }
-
-    buildDayButtons();
-    buildTiles(morningGrid, 'm');
-    buildTiles(nightGrid, 'n');
-    buildTable();
-    select(0); // Day 1 selected by default
-  })();
-</script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
   </body>
 </html>
