@@ -90,123 +90,129 @@
     </header>
 
 
-    <!-- ================= FOLLISIX BANNER ================= -->
-    <section class="w-full overflow-hidden">
-      <div class="swiper bannerSwiper relative w-full">
-        <div class="swiper-wrapper">
+   
 
-          <!-- Banner 1 -->
-          <div class="swiper-slide">
-            <div class="relative w-full overflow-hidden bg-[#002b43]">
+<!-- ================= FOLLISIX BANNER ================= -->
+<section class="w-full overflow-hidden">
+  <div class="swiper bannerSwiper relative w-full">
+    <div class="swiper-wrapper">
 
-              <!-- Background Image -->
-              <picture>
-                <source
-                  media="(max-width: 767px)"
-                  srcset="./src/images/Follisix%20Banner%20Landing%20mob.webp"
-                />
-                <img
-                  src="./src/images/Follisix%20Banner%20desk.webp"
-                  alt="Follisix by VCare - 7 Day Home Care Routine"
-                  class="block h-auto min-h-[600px] w-full object-cover md:min-h-0"
-                />
-              </picture>
+     
+<!-- Banner 1 -->
+<div class="swiper-slide">
+  <div class="relative w-full overflow-hidden bg-[#002b43]">
 
-              <!-- Banner Overlay -->
-              <div class="absolute inset-0 z-10">
+    <!-- Mobile Image: Natural Aspect Ratio -->
+    <picture>
+      <source
+        media="(max-width: 767px)"
+        srcset="./src/images/Follisix Banner mobile.webp"
+      />
 
-                <!-- Main Heading and Buttons -->
-                <div class="absolute bottom-[17%] left-[5%] max-w-[780px] !text-white md:bottom-[14%]">
-                  <h1 class="mb-5 !text-start !text-white">
-                    Grow your hair back in simple<br class="hidden md:block " />
-                    7-Day Home Care Routine!
-                  </h1>
+      <img
+        src="./src/images/Follisix Banner desk.webp"
+        alt="Follisix by VCare - 7 Day Home Care Routine"
+        class="block h-auto w-full md:min-h-0"
+      />
+    </picture>
 
-                  <div class="flex flex-wrap items-center gap-3">
-                    <a
-                      href="#book"
-                      class="inline-flex items-center gap-3 rounded-md border border-white/50 px-4 py-3 text-sm font-medium text-white transition hover:bg-white hover:text-[#062C45]"
-                    >
-                      Book Free Consultation
-                      <span class="flex h-5 w-5 items-center justify-center rounded bg-[#B5D214] text-black">
-                        <img src="/src/images/leftarrw.svg" alt="">
-                      </span>
-                    </a>
+    <!-- DESKTOP CONTENT -->
+    <div class="absolute inset-0 z-10 hidden md:block">
 
-                    <a
-                      href="#kit"
-                      class="inline-flex items-center gap-3 rounded-md bg-white px-4 py-3 text-sm font-medium text-[#062C45] transition hover:bg-[#FFD36B]"
-                    >
-                      Discover the New Kit
-                      <span class="flex h-5 w-5 items-center justify-center rounded bg-[#062C45] text-white">
-                        <img src="/src/images/arrowleftlef.svg" alt="">
-                      </span>
-                    </a>
-                  </div>
-                </div>
+      <div class="absolute bottom-[14%] left-[5%] max-w-[780px] text-white">
 
-                <!-- Bottom Information Bar -->
-                <div class="absolute bottom-[3%] left-[5%] right-[2%] hidden border-t border-white/60 pt-5 text-sm text-white md:flex md:items-center md:justify-between">
-                  <p class="!text-[#FFFFFF]">Trichology Expertise</p>
-                  <p class="!text-[#FFFFFF]">Bringing Professional Hair Care Closer to You</p>
-                </div>
+        <h1 class="mb-5 !text-start !text-white">
+          Grow your hair back in simple
+          <br />
+          7-Day Home Care Routine!
+        </h1>
 
-              </div>
-            </div>
-          </div>
+        <div class="flex flex-wrap items-center gap-3">
 
-          <!-- Banner 2 -->
-          <div class="swiper-slide">
-            <picture>
-              <source
-                media="(max-width: 767px)"
-                srcset="./src/images/injectable_Banner-mob-02.webp"
-              />
-              <img
-                src="./src/images/injectable%20Banner-desc-02.webp"
-                alt="VCare treatment banner"
-                class="block h-auto w-full object-cover"
-              />
-            </picture>
-          </div>
+          <a
+            href="#book"
+            class="inline-flex items-center gap-3 rounded-md border border-white/50 px-4 py-3 text-sm font-medium text-white transition hover:bg-[#062C45]"
+          >
+            Book Free Consultation
+
+            <span class="flex h-5 w-5 items-center justify-center rounded bg-[#B5D214]">
+              <img src="/src/images/leftarrw.svg" alt="" />
+            </span>
+          </a>
+
+          <a
+            href="#kit"
+            class="inline-flex items-center gap-3 rounded-md bg-white px-4 py-3 text-sm font-medium text-[#062C45] transition hover:bg-[#FFD36B]"
+          >
+            Discover the New Kit
+
+            <span class="flex h-5 w-5 items-center justify-center rounded bg-[#062C45]">
+              <img src="/src/images/arrowleftlef.svg" alt="" />
+            </span>
+          </a>
 
         </div>
+      </div>
 
-        <!-- Previous Arrow -->
-        <button
-          type="button"
-          class="bannerPrev absolute left-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:left-6 md:h-11 md:w-11"
-          aria-label="Previous banner"
+      <!-- Desktop Bottom Information -->
+      <div class="absolute bottom-[3%] left-[5%] right-[2%] flex items-center justify-between border-t border-white/60 pt-5 text-sm text-white">
+        <p>Trichology Expertise</p>
+        <p>Bringing Professional Hair Care Closer to You</p>
+      </div>
+
+    </div>
+
+    <!-- MOBILE CONTENT -->
+    <div class="bg-[#002b43] px-5 py-6 text-white md:hidden">
+
+      <h1 class="mb-4 text-left text-2xl font-semibold leading-tight !text-white">
+        Grow your hair back in simple 7-Day Home Care Routine!
+      </h1>
+
+      <div class="flex flex-col gap-3 min-[400px]:flex-row min-[400px]:flex-wrap">
+
+        <a
+          href="#book"
+          class="inline-flex items-center justify-center gap-3 rounded-md border border-white/50 px-4 py-3 text-sm font-medium text-white transition hover:bg-[#062C45]"
         >
-          <svg xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24" fill="none"
-            stroke="#FFFFFF" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round"
-            class="h-5 w-5">
-            <path d="M15 18l-6-6 6-6"/>
-          </svg>
-        </button>
+          Book Free Consultation
 
-        <!-- Next Arrow -->
-        <button
-          type="button"
-          class="bannerNext absolute right-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full transition hover:bg-white/20 md:right-6 md:h-11 md:w-11"
-          aria-label="Next banner"
+          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded bg-[#B5D214]">
+            <img src="/src/images/leftarrw.svg" alt="" class="h-3 w-3" />
+          </span>
+        </a>
+
+        <a
+          href="#kit"
+          class="inline-flex items-center justify-center gap-3 rounded-md bg-white px-4 py-3 text-sm font-medium text-[#062C45] transition hover:bg-[#FFD36B]"
         >
-          <svg xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24" fill="none"
-            stroke="#FFFFFF" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round"
-            class="h-5 w-5">
-            <path d="M9 18l6-6-6-6"/>
-          </svg>
-        </button>
+          Discover the New Kit
 
-        <!-- Pagination -->
-        <div class="bannerPagination absolute bottom-3 left-0 z-20 flex w-full justify-center"></div>
+          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded bg-[#062C45]">
+            <img src="/src/images/arrowleftlef.svg" alt="" class="h-3 w-3" />
+          </span>
+        </a>
 
       </div>
-    </section>
+
+    </div>
+
+  </div>
+</div>
+
+
+     
+    </div>
+
+   
+
+    <!-- Pagination -->
+    <div class="bannerPagination absolute bottom-3 left-0 z-20 flex w-full justify-center"></div>
+
+  </div>
+</section>
+
+
 
 
     <section class="relative z-10 w-full rounded-b-[40px] bg-white ">
@@ -219,7 +225,7 @@
             <div class="p-4 md:py-10 md:pl-10 md:pr-10 mt-20">
               <div class="flex items-center justify-center overflow-hidden rounded-md bg-[#FFE1A2] ">
                 <img
-                  src="./src/images/Follisix%202.png"
+                  src="./src/images/KIT1.webp"
                   alt="Follisix Hair Care Kit"
                   class="h-full w-full object-cover"
                 />
@@ -288,6 +294,7 @@
         </div>
 
         <!-- Product Cards -->
+         
         <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:h-[819px]">
 
           <!-- CARD 1: SHAMPOO -->
@@ -298,7 +305,7 @@
               <!-- FRONT -->
               <div class="flip-card-front">
                 <div class="">
-                  <img src="./src/images/Frame%2028272.png" alt="Follisix Shampoo"
+                  <img src="./src/images/FOLLISIX SHAMPOO.webp" alt="Follisix Shampoo"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -307,7 +314,7 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
                 </div>
 
-                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+                <h5 class=" mt-2 !font-bold  text-[#201719]">INGREDIENTS</h5>
 
                 <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
@@ -333,7 +340,7 @@
               <!-- BACK -->
               <div class="flip-card-back">
                 <div class="">
-                  <img src="./src/images/Frame%2028272.png" alt="Follisix Shampoo"
+                  <img src="./src/images/FOLLISIX SHAMPOO.webp" alt="Follisix Shampoo"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -342,7 +349,7 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">200 ml</span>
                 </div>
                 <div class="flex h-full flex-col  p-6">
-
+                    <h5 class=" mt-2 !font-bold  text-[#201719]">BENEFITS</h5>
                   <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
                       <p>Hydration and moisture retention</p>
@@ -377,7 +384,7 @@
               <!-- FRONT -->
               <div class="flip-card-front">
                 <div class="">
-                  <img src="./src/images/Anagenix%20Hair%20Lotion.png" alt="Anagenix Hair Lotion"
+                  <img src="./src/images/FOLLISIX ANAGENIX.webp" alt="Anagenix Hair Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -386,7 +393,7 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white mb-[26px]">75 ml</span>
                 </div>
 
-                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+                <h5 class=" mt-2 !font-bold  text-[#201719]">INGREDIENTS</h5>
 
                 <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
@@ -412,7 +419,7 @@
               <!-- BACK -->
               <div class="flip-card-back ">
                 <div class="">
-                  <img src="./src/images/Anagenix%20Hair%20Lotion.png" alt="Anagenix Hair Lotion"
+                  <img src="./src/images/FOLLISIX ANAGENIX.webp" alt="Anagenix Hair Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -421,22 +428,23 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">75 ml</span>
                 </div>
                 <div class="flex h-full flex-col justify-center p-6">
-
+                      <h5 class=" mt-2 !font-bold  text-[#201719]">BENEFITS</h5>
                   <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Hydration and moisture retention</p>
+                      <p>Follicle stimulation and micro-circulation</p>
+                    </li>
+                 
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Keratin reinforcement</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Barrier repair</p>
+                      <p>Anti-hair-fall, anti-irritation, calming and hair growth</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Keratin reinforcement and hair strengthening</p>
+                      <p>Scalp soothing and nutrient support</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
-                    </li>
-                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Circulation and scalp vitality</p>
+                      <p>Anti-hair-fall, DHT blockage, anti-inflammatory and micro-circulation</p>
                     </li>
                   </ul>
 
@@ -456,7 +464,7 @@
               <!-- FRONT -->
               <div class="flip-card-front">
                 <div class="">
-                  <img src="./src/images/Day%20Care%20Lotion1.png" alt="Day Care Lotion"
+                  <img src="./src/images/FOLLISIX DAY CARE LOTION.webp" alt="Day Care Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -465,7 +473,7 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">50 ml</span>
                 </div>
 
-                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+                <h5 class=" mt-2 !font-bold  text-[#201719]">INGREDIENTS</h5>
 
                 <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-4">
@@ -497,7 +505,7 @@
               <!-- BACK -->
               <div class="flip-card-back">
                 <div class="">
-                  <img src="./src/images/Day%20Care%20Lotion1.png" alt="Day Care Lotion"
+                  <img src="./src/images/FOLLISIX DAY CARE LOTION.webp" alt="Day Care Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -506,22 +514,30 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">50 ml</span>
                 </div>
                 <div class="flex h-full flex-col justify-center p-6">
-
+                      <h5 class=" mt-2 !font-bold  text-[#201719]">BENEFITS</h5>
                   <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Hydration and moisture retention</p>
+                      <p>Micro-circulation, follicle repair, thicker hair</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Barrier repair</p>
+                      <p>Deep hydration and moisture matrix</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Keratin reinforcement and hair strengthening</p>
+                      <p>Hair conditioning and repair; natural moisturizing factor</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                      <p>Hair conditioning and nourishing</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Circulation and scalp vitality</p>
+                      <p>Strengthens the hair root, follicular anchorage, keratin production, micro-circulation</p>
+                    </li>
+                    <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-irritation, anti-hair-fall, calming and hair regrowth</p>
+                    </li>
+                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p> <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
+                      <p>Anti-irritation, anti-hair-fall, calming and hair regrowth</p>
+                    </li></p>
                     </li>
                   </ul>
 
@@ -541,7 +557,7 @@
               <!-- FRONT -->
               <div class="flip-card-front">
                 <div class="">
-                  <img src="./src/images/Night%20Care%20Lotion.png" alt="Night Care Lotion"
+                  <img src="./src/images/FOLLISIX NIGHT CARE LOTION.webp" alt="Night Care Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -550,7 +566,7 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white mb-[26px]">75 ml</span>
                 </div>
 
-                <h5 class=" mt-2 !font-bold  text-[#201719]">Ingredients</h5>
+                <h5 class=" mt-2 !font-bold  text-[#201719]">INGREDIENTS</h5>
 
                 <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                   <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-2">
@@ -576,7 +592,7 @@
               <!-- BACK -->
               <div class="flip-card-back">
                 <div class="">
-                  <img src="./src/images/Night%20Care%20Lotion.png" alt="Night Care Lotion"
+                  <img src="./src/images/FOLLISIX NIGHT CARE LOTION.webp" alt="Night Care Lotion"
                        class="h-full w-auto object-contain transition duration-500 group-hover:scale-105" />
                 </div>
 
@@ -585,22 +601,22 @@
                   <span class="shrink-0 rounded-full bg-[#315778] px-2 py-1 text-[10px] text-white">75 ml</span>
                 </div>
                 <div class="flex h-full flex-col justify-center p-6">
-
+                    <h5 class=" mt-2 !font-bold  text-[#201719]">BENEFITS</h5>
                   <ul class="space-y-2 text-[11px] leading-[17px] text-[#44383A] md:text-xs">
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Hydration and moisture retention</p>
+                      <p>Angiogenesis, follicle stimulation, follicular cell renewal and dermal papilla development</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Barrier repair</p>
+                      <p>DHT blocker, anti-inflammatory, hair anchorage</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Keratin reinforcement and hair strengthening</p>
+                      <p>Moisture and barrier support</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Anti-inflammatory and antioxidant; rich in minerals and vitamins</p>
+                      <p>Essential vitamins and nutrient support</p>
                     </li>
                     <li class="relative pl-3 before:absolute before:left-0 before:top-[6px] before:h-[5px] before:w-[5px] before:bg-[#A0B400] mt-6">
-                      <p>Circulation and scalp vitality</p>
+                      <p>Micro-circulation, DHT blockage, cell renewal</p>
                     </li>
                   </ul>
 
@@ -614,7 +630,7 @@
         </div>
 
         <!-- Footer Text -->
-        <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm mb-12 mt-[156px]">
+        <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm mb-12 mt-[270px]">
           We Believe in Science, Transparency, and Informed Choices.
         </p>
 
@@ -1148,10 +1164,10 @@
       (function () {
         // ---- DATA ----------------------------------------------------------
         var PRODUCTS = [
-          { id: 'shampoo',  label: 'Shampoo',              tableName: 'Follisix Shampoo',     img: './src/images/follisix-shampoo.webp' },
-          { id: 'anagenix', label: 'Anagenix Hair Lotion', tableName: 'Anagenix Hair Lotion', img: './src/images/Anagenix Hair Lotion.png' },
-          { id: 'day',      label: 'Day Care Lotion',      tableName: 'Day Care Lotion',      img: './src/images/Day Care Lotion.png' },
-          { id: 'night',    label: 'Night Care Lotion',    tableName: 'Night Care Lotion',    img: './src/images/Night Care Lotion.png' }
+          { id: 'shampoo',  label: 'Shampoo',              tableName: 'Follisix Shampoo',     img: './src/images/FOLLISIX SHAMPOO.webp' },
+          { id: 'anagenix', label: 'Anagenix Hair Lotion', tableName: 'Anagenix Hair Lotion', img: './src/images/FOLLISIX ANAGENIX.webp' },
+          { id: 'day',      label: 'Day Care Lotion',      tableName: 'Day Care Lotion',      img: './src/images/FOLLISIX DAY CARE LOTION.webp' },
+          { id: 'night',    label: 'Night Care Lotion',    tableName: 'Night Care Lotion',    img: './src/images/FOLLISIX NIGHT CARE LOTION.webp' }
         ];
 
         // Day 1 to Day 7: products used in the morning (m) and at night (n)
@@ -1294,20 +1310,22 @@
         // Replace these image paths with your actual images.
         const hairStages = {
           male: [
-            { stage: "Stage 1", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 2", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 3", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 4", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 5", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 6", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" },
-            { stage: "Stage 7", type: "Pattern hair loss", image: "./src/images/Frame 28279.png" }
+            { stage: "Stage 1", type: "Pattern hair loss", image: "./src/images/stage 01male.webp" },
+            { stage: "Stage 2", type: "Pattern hair loss", image: "./src/images/stage 02male.webp" },
+            { stage: "Stage 3", type: "Pattern hair loss", image: "./src/images/stage 03male.webp" },
+            { stage: "Stage 4", type: "Pattern hair loss", image: "./src/images/stage 04male.webp" },
+            { stage: "Stage 5", type: "Pattern hair loss", image: "./src/images/stage 05male.webp" },
+            // { stage: "Stage 6", type: "Pattern hair loss", image: "./src/images/stage 06male.webp" },
+            // { stage: "Stage 7", type: "Pattern hair loss", image: "./src/images/stage 07male.webp" }
           ],
 
           female: [
-            { stage: "Stage 1", type: "Female pattern hair loss", image: "./src/images/female-stage-1.webp" },
-            { stage: "Stage 2", type: "Female pattern hair loss", image: "./src/images/female-stage-2.webp" },
-            { stage: "Stage 3", type: "Female pattern hair loss", image: "./src/images/female-stage-3.webp" },
-            { stage: "Stage 4", type: "Female pattern hair loss", image: "./src/images/female-stage-4.webp" }
+            { stage: "Stage 1", type: "Female pattern hair loss", image: "./src/images/stage 01female.webp" },
+            { stage: "Stage 2", type: "Female pattern hair loss", image: "./src/images/stage 02female.webp" },
+            { stage: "Stage 3", type: "Female pattern hair loss", image: "./src/images/stage 03female.webp" },
+            { stage: "Stage 4", type: "Female pattern hair loss", image: "./src/images/stage 04female.webp" },
+            { stage: "Stage 5", type: "Female pattern hair loss", image: "./src/images/stage 05female.webp" }
+            
           ]
         };
 
