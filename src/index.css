@@ -1,21 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
 
+/* Fonts are now loaded from <head> in index.html (no @import = no render-blocking chain) */
+/* Fonts are now loaded from <head> in index.html (no @import = no render-blocking chain) */
 @import "tailwindcss";
 
-/* Base element styles live in the base layer so Tailwind utility classes
-   (text-2xl, text-[11px], text-[#585858] ...) can override them. */
 @layer base {
-
-  * {
-    box-sizing: border-box;
-  }
+  * { box-sizing: border-box; }
 
   body {
     margin: 0;
     font-family: 'Archivo', Arial, sans-serif;
   }
-
-  /* HEADINGS */
 
   h1 {
     font-family: 'Space Grotesk', sans-serif;
@@ -53,8 +48,7 @@
     color: #0D0D0D;
   }
 
-  h5,
-  h6 {
+  h5, h6 {
     font-family: 'Archivo', sans-serif;
     font-size: 14px;
     font-weight: 500;
@@ -71,8 +65,59 @@
   }
 }
 
-/* FLIP CARD */
+/* Green square bullet used in the product cards */
+.bl {
+  position: relative;
+  padding-left: 12px;
+}
+.bl::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 5px;
+  height: 5px;
+  background: #A0B400;
+}
 
+/* FAQ */
+.faq {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #E2E2E2;
+  background: #F1F1F1;
+}
+.faq-q {
+  display: flex;
+  cursor: pointer;
+  list-style: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #202020;
+}
+.faq-q::-webkit-details-marker { display: none; }
+.faq-i {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: #111;
+  transition: transform .3s;
+}
+.faq[open] .faq-i { transform: rotate(180deg); }
+.faq-a {
+  padding: 0 20px 16px;
+  font-size: 14px;
+  color: #585858;
+}
+@media (min-width: 768px) {
+  .faq-q { padding: 16px 20px; font-size: 16px; }
+}
+
+/* FLIP CARD */
 .flip-card {
   perspective: 1200px;
   min-width: 0;
@@ -90,9 +135,7 @@
   transition: transform 0.75s cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
-.flip-card.is-flipped .flip-card-inner {
-  transform: rotateY(180deg);
-}
+.flip-card.is-flipped .flip-card-inner { transform: rotateY(180deg); }
 
 .flip-card-front,
 .flip-card-back {
@@ -107,10 +150,7 @@
   -webkit-backface-visibility: hidden;
 }
 
-.flip-card-back {
-  transform: rotateY(180deg);
-  background: #FFFFFF;
-}
+.flip-card-back { transform: rotateY(180deg); }
 
 .flip-card:focus-visible {
   outline: 3px solid #b5d214;
@@ -119,42 +159,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .flip-card-inner {
-    transition: none;
-  }
+  .flip-card-inner { transition: none; }
 }
 
-/* PRODUCT TILE (kept for compatibility; tiles also use Tailwind utilities in JS) */
+/* Unused .tile / .tile-inner / .tile-face / .tile-back rules removed */
 
-.tile {
-  perspective: 900px;
-}
-
-.tile-inner {
-  position: relative;
-  aspect-ratio: 1 / 1.2;
-  transform-style: preserve-3d;
-  transition: transform 0.6s cubic-bezier(0.2, 0.75, 0.25, 1);
-}
-
-.tile.is-active .tile-inner {
-  transform: rotateY(180deg);
-}
-
-.tile-face {
-  position: absolute;
-  inset: 0;
-  border-radius: 8px;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-
-.tile-back {
-  transform: rotateY(180deg);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .tile-inner {
-    transition: none;
-  }
+/* Skip rendering work for below-the-fold sections until they are near the viewport */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
