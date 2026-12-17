@@ -6,7 +6,7 @@
   <title>VCare | Follisix Home Hair Care Kit</title>
   <meta name="theme-color" content="#ffffff" />
   <meta name="description" content="Follisix by VCare: a clinical 7-day home hair care routine with shampoo, Anagenix lotion, day care and night care lotions. Book a free consultation." />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="./src/images/favicon.svg" />
 
   <!-- Fonts: preconnect + non-blocking load, only the weights used -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,6 +22,7 @@
   <!-- Preload hero (LCP) image for the matching device only -->
   <link rel="preload" as="image" href="./src/images/Follisix%20Banner%20mobile.webp" media="(max-width: 767px)" fetchpriority="high" />
   <link rel="preload" as="image" href="./src/images/Follisix%20Banner%20desk.webp" media="(min-width: 768px)" fetchpriority="high" />
+
 </head>
 
 <body class="m-0 bg-[#f8f6f1] font-sans">
@@ -36,10 +37,10 @@
 
       <nav class="hidden xl:block" aria-label="Main">
         <ul class="flex items-center gap-10 text-[15px]">
-          <li><a href="#injectables" class="transition-colors hover:text-[#003B8B]">Injectables</a></li>
-          <li><a href="#doctors" class="transition-colors hover:text-[#003B8B]">Our Doctors</a></li>
-          <li><a href="#about" class="transition-colors hover:text-[#003B8B]">About VCare</a></li>
-          <li><a href="#reviews" class="transition-colors hover:text-[#003B8B]">Reviews</a></li>
+          <li><a href="#thekit" class="transition-colors hover:text-[#003B8B]">The kit</a></li>
+          <li><a href="#whats_inside" class="transition-colors hover:text-[#003B8B]">What’s Inside</a></li>
+          <li><a href="#How_to_use" class="transition-colors hover:text-[#003B8B]">How to use</a></li>
+          <li><a href="#whoits_for" class="transition-colors hover:text-[#003B8B]">Who It's For</a></li>
           <li><a href="#faqs" class="transition-colors hover:text-[#003B8B]">FAQs</a></li>
         </ul>
       </nav>
@@ -79,14 +80,14 @@
     <!-- MOBILE MENU -->
     <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 pb-6 pt-2 sm:px-8 xl:hidden">
       <ul class="divide-y divide-slate-100 text-base">
-        <li><a href="#injectables" class="block py-3">Injectables</a></li>
-        <li><a href="#doctors" class="block py-3">Our Doctors</a></li>
-        <li><a href="#about" class="block py-3">About VCare</a></li>
-        <li><a href="#reviews" class="block py-3">Reviews</a></li>
+        <li><a href="#thekit" class="block py-3">The kit</a></li>
+        <li><a href="#whats_inside" class="block py-3">What’s Inside</a></li>
+        <li><a href="#How_to_use" class="block py-3">How to use</a></li>
+        <li><a href="#whoits_for" class="block py-3">Who It's For</a></li>
         <li><a href="#faqs" class="block py-3">FAQs</a></li>
       </ul>
 
-      <div class="mt-4 flex flex-col gap-3 sm:flex-row">
+      <!-- <div class="mt-4 flex flex-col gap-3 sm:flex-row">
         <a href="tel:+910000000000"
           class="flex flex-1 items-center justify-center gap-3 rounded-md border border-[#b9d84a] px-4 py-3 text-[#003B8B]">
           Connect With Us
@@ -96,7 +97,7 @@
           Book Free Consultation
           <img src="./src/images/rgtarrow.svg" alt="" />
         </a>
-      </div>
+      </div> -->
     </div>
   </header>
 
@@ -177,40 +178,70 @@
     </div>
   </section>
 
-  <!-- ================= KIT INTRO ================= -->
-  <section class="relative z-10 w-full rounded-b-[40px] bg-white">
-    <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
-      <div class="overflow-hidden bg-white">
-        <div class="grid grid-cols-1 items-center md:grid-cols-2">
+  <section class="w-full bg-[#FDE392] py-4" aria-label="Key benefits">
+    <div class="mx-auto flex max-w-[1600px] items-center gap-4 px-5 md:gap-6 md:px-10">
 
-          <div class="p-4 md:py-10 md:pl-10 md:pr-10 mt-20">
-            <div class="flex items-center justify-center overflow-hidden rounded-md bg-[#FFE1A2]">
-              <img src="./src/images/KIT1.webp" alt="Follisix Hair Care Kit" width="800" height="800"
-                   loading="lazy" decoding="async" class="h-full w-full object-cover" />
-            </div>
-          </div>
+      <p class="m-0 shrink-0 text-sm font-semibold text-[#111111] md:text-base">Hero Ingredients</p>
 
-          <div class="flex flex-col justify-center px-5 py-8 md:border-l md:border-dashed md:border-[#201719]/60 md:px-[76px] md:py-10">
-            <p class="text-[11px] font-medium text-[#201719]">Follisix Hair Care Kit</p>
+      <div class="vc-marquee flex min-w-0 flex-1 overflow-hidden whitespace-nowrap text-sm text-[#111111] md:text-base">
+        <ul class="vc-marquee-list m-0 flex min-w-full shrink-0 list-none items-center justify-around gap-4 p-0 pr-4">
+          <li class="flex items-center gap-4">Activates Hair Follicles <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Boosts Blood Circulation <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Supports Cell Renewal <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Strengthens Hair Roots <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Helps Control DHT <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Extends Hair Growth Phase <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+          <li class="flex items-center gap-4">Supports Hair Regrowth <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]" aria-hidden="true"></span></li>
+        </ul>
 
-            <!-- was a 3rd <h1>; only one h1 per page is best for SEO -->
-            <h2 class="mt-3 text-2xl font-bold uppercase !text-start leading-tight text-[#201719] md:text-[32px] md:leading-[40px]">
-              Clinical Hair Care.<br class="hidden md:block" />
-              Now in Your Home.
-            </h2>
-
-            <p class="mt-3 max-w-[300px] text-[11px] leading-[16px] text-[#201719]">
-              Activates Hair Follicles | Boosts Blood Circulation | Supports Cell Renewal | Strengthens Hair Roots | Helps Control DHT| Extends Hair Growth Phase| Supports Hair Regrowth
-            </p>
-          </div>
-
-        </div>
+        <!-- duplicate copy for seamless loop -->
+        <ul class="vc-marquee-list m-0 flex min-w-full shrink-0 list-none items-center justify-around gap-4 p-0 pr-4" aria-hidden="true">
+          <li class="flex items-center gap-4">Activates Hair Follicles <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Boosts Blood Circulation <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Supports Cell Renewal <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Strengthens Hair Roots <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Helps Control DHT <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Extends Hair Growth Phase <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+          <li class="flex items-center gap-4">Supports Hair Regrowth <span class="h-2 w-2 rounded-full border-2 border-[#B07D2B]"></span></li>
+        </ul>
       </div>
+
     </div>
   </section>
+  <!-- ================= KIT INTRO ================= -->
+  <section class="relative z-10 w-full rounded-b-[40px] bg-white" id="thekit">
+  <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
+    <div class="overflow-hidden bg-white">
+      <div class="grid grid-cols-1 items-center md:grid-cols-2">
+
+        <div class="p-4 md:py-10 md:pl-10 md:pr-10 mt-20">
+          <div class="flex items-center justify-center overflow-hidden rounded-md bg-[#FFE1A2]">
+            <img src="./src/images/KIT1.webp" alt="Follisix Hair Care Kit" width="800" height="800"
+                 loading="lazy" decoding="async" class="h-full w-full object-cover" />
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-center px-5 py-8 md:border-l md:border-dashed md:border-[#201719]/60 md:px-[76px] md:py-10">
+          <p class="text-[15px] font-medium text-[#201719]">Follisix Hair Care Kit</p>
+
+          <!-- was a 3rd <h1>; only one h1 per page is best for SEO -->
+          <h2 class="mt-3 text-2xl font-bold uppercase !text-start !leading-[1.2] text-[#201719] md:text-[42px] md:!leading-[1.15]">
+            Clinical Hair Care.<br class="hidden md:block" />
+            Now in Your Home.
+          </h2>
+
+          <p class="mt-4 text-[15px] !leading-relaxed text-[#201719] md:text-base md:!leading-7">
+            Activates Hair Follicles | Boosts Blood Circulation | Supports Cell Renewal | Strengthens Hair Roots | Helps Control DHT | Extends Hair Growth Phase | Supports Hair Regrowth
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 
   <!-- ================= FOLLISIX KIT SECTION ================= -->
-  <section id="kit" class="relative -mt-10 overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE] px-5 pb-12 pt-[88px] md:px-10 lg:px-14">
+  <section id="whats_inside" class="relative -mt-10 overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE] px-5 pb-12 pt-[88px] md:px-10 lg:px-14">
 
     <div class="relative z-10 mx-auto max-w-[1600px]">
 
@@ -457,14 +488,14 @@
 
       </div>
 
-      <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm mb-12 mt-[270px]">
+      <p class="mt-6 text-center text-xs italic tracking-wide !text-white md:text-sm mb-12 md:mt-[270px] ">
         We Believe in Science, Transparency, and Informed Choices.
       </p>
     </div>
   </section>
 
   <!-- ================= SUITABILITY ================= -->
-  <section class="relative z-10 -mt-12 w-full rounded-t-[40px] bg-white py-10 md:py-12">
+  <section class="relative z-10 -mt-12 w-full rounded-t-[40px] bg-white py-10 md:py-12" id="whoits_for">
     <div class="mx-auto w-full max-w-[1600px] px-5 md:px-10">
 
       <div class="text-center">
@@ -485,9 +516,8 @@
         </div>
       </div>
 
-      <div id="stageTrack"
-        class="mt-9 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-1 md:gap-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"></div>
-
+            <div id="stageTrack"
+        class="mt-9 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-1 md:gap-6 lg:justify-center [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"></div>
       <div class="mt-7 flex justify-center gap-2">
         <button id="stagePrev" type="button" aria-label="Previous"
           class="flex h-8 w-8 items-center justify-center rounded-full border border-[#777] text-[#555] transition hover:bg-[#0A2947] hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
@@ -499,7 +529,7 @@
         </button>
       </div>
 
-      <p class="mx-auto mt-8 max-w-[1236px] rounded-md border border-[#BDBDBD] bg-[#F4F4F4] px-4 py-4 text-center text-sm leading-relaxed !text-[#585858] md:text-base">
+      <p class="mx-auto mt-8 max-w-[1236px] rounded-md border border-[#BDBDBD] bg-[#F4F4F4] px-4 py-4 text-center text-sm leading-relaxed  md:text-base">
         If you experience severe hair loss or have hair and scalp concerns different from those shown above, please consult our doctors before using Follisix.
       </p>
 
@@ -507,7 +537,7 @@
   </section>
 
   <!-- ================= HOW TO USE ================= -->
-  <section class="cv-auto w-full bg-[#F2F2F2] py-12">
+  <section class="cv-auto w-full bg-[#F2F2F2] py-12" id="How_to_use">
     <div class="container mx-auto max-w-[1600px] px-5 md:px-10">
 
       <h2 class="text-start text-3xl font-semibold text-[#201719]">How to use</h2>
@@ -569,101 +599,101 @@
   </section>
 
   <!-- ================= HOME CARE ================= -->
-  <div class="w-full overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE]">
+<div class="w-full overflow-hidden bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE]">
 
-    <section class="relative z-10 w-full rounded-b-[32px] bg-white">
-      <div class="mx-auto max-w-[1600px] px-5 py-10 md:px-10 md:py-12 lg:px-12 lg:py-14">
+  <section class="relative z-10 w-full rounded-b-[32px] bg-white">
+    <div class="mx-auto max-w-[1600px] px-5 py-8 md:px-10 md:py-12 lg:px-12 lg:py-14">
 
-        <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+      <div class="grid grid-cols-1 items-center gap-6 md:grid-cols-2 md:gap-12">
 
-          <div>
-            <p class="mb-1 text-xs font-medium !text-[#585858] md:text-sm">How to Get Started?</p>
+        <div>
+          <p class="mb-2 text-xs font-medium md:text-sm">How to Get Started?</p>
 
-            <h2 class="max-w-[81%] leading-[1.2] !text-start text-[#111111] md:text-[30px]">
-              Watch our experts explain how the kit works and how to use it effectively for the best results.
-            </h2>
-
-            <ul class="mt-3 space-y-2">
-              <li class="flex items-center gap-2 text-xs md:text-sm">
-                <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
-                <p class="!text-[#585858]">How to follow the 7-day routine?</p>
-              </li>
-              <li class="flex items-center gap-2 text-xs md:text-sm">
-                <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
-                <p class="!text-[#585858]">How long does it take to see results?</p>
-              </li>
-              <li class="flex items-center gap-2 text-xs md:text-sm">
-                <span class="h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
-                <p class="!text-[#585858]">When does hair loss need medical attention?</p>
-              </li>
-            </ul>
-          </div>
-
-          <div class="w-full">
-            <div class="flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-[#F2F2F2]">
-              <span class="text-sm font-medium text-black">Video</span>
-              <!-- When you add the video: use <iframe loading="lazy" ...> or a poster image + click-to-load (don't load YouTube up front) -->
-            </div>
-          </div>
-
-        </div>
-
-        <div class="mt-10 md:mt-12">
-          <h2 class="text-center text-xl font-semibold text-[#202020] md:text-[25px]">
-            Why Choose VCare’s Home Treatment Kit ?
+          <h2 class="!text-start !text-[20px] !leading-[1.35] text-[#111111] md:max-w-[81%] md:!text-[30px] md:!leading-[1.2]">
+            Watch our experts explain how the kit works and how to use it effectively for the best results.
           </h2>
 
-          <div class="mt-8 grid grid-cols-2 gap-x-4 gap-y-7 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
+          <ul class="mt-4 space-y-2.5">
+            <li class="flex items-start gap-2.5 text-[13px] md:text-sm">
+              <span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+              <p class="!leading-5">How to follow the 7-day routine?</p>
+            </li>
+            <li class="flex items-start gap-2.5 text-[13px] md:text-sm">
+              <span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+              <p class="!leading-5">How long does it take to see results?</p>
+            </li>
+            <li class="flex items-start gap-2.5 text-[13px] md:text-sm">
+              <span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-[#95B500]"></span>
+              <p class="!leading-5">When does hair loss need medical attention?</p>
+            </li>
+          </ul>
+        </div>
 
-            <div class="text-center">
-              <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">Backed by 23 years of Expertise</h4>
-              <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444] pt-[34px]">Developed with years of expertise in hair and scalp care.</p>
-            </div>
-
-            <div class="text-center">
-              <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">In-House R&amp;D</h4>
-              <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444] pt-[34px]">Formulated by our dedicated research and development team.</p>
-            </div>
-
-            <div class="text-center">
-              <h4 class="text-sm font-medium leading-snug !text-[#090909] md:text-base">Certified<br class="hidden lg:block"> Manufacturing</h4>
-              <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">Manufactured in our ISO 9001 and GMP-certified facilities.</p>
-            </div>
-
-            <div class="text-center">
-              <h4 class="text-sm font-medium leading-snug text-[#151515] md:text-base">Science-Backed<br class="hidden lg:block"> Formulations</h4>
-              <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">Developed through advanced research in cosmetics and nutraceuticals.</p>
-            </div>
-
-            <div class="text-center">
-              <h4 class="text-sm font-medium leading-snug text-[#151515] md:text-base">Focus on Quality &amp;<br class="hidden lg:block"> Safety</h4>
-              <p class="mx-auto mt-2 text-xs leading-[1.5] text-[#444444]">Formulated with a focus on quality, safety and evolving hair care needs.</p>
-            </div>
-
+        <div class="w-full">
+          <div class="flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-[#F2F2F2]">
+            <span class="text-sm font-medium text-black">Video</span>
+            <!-- When you add the video: use <iframe loading="lazy" ...> or a poster image + click-to-load -->
           </div>
         </div>
 
       </div>
-    </section>
 
-    <!-- BOTTOM CTA -->
-    <section id="book" class="relative w-full">
-      <div class="flex flex-col items-center justify-center px-5 py-8 text-center md:py-10 mt-[64px] mb-[64px]">
-        <h4 class="pt-2 text-base !text-white md:text-xl">ANOTHER DAY OF</h4>
-        <h2 class="pt-2 text-3xl font-semibold !text-white md:text-[40px]">WORRYING?</h2>
-        <h3 class="pt-2 text-xl !text-white md:text-[30px]">OR DAY ONE OF CARING?</h3>
-        <p class="pt-2 text-sm !text-white md:text-base">Begin your hair care journey with Follisix.</p>
+      <div class="mt-10 md:mt-12">
+        <h2 class="text-center !text-[20px] font-semibold !leading-[1.35] text-[#202020] md:!text-[25px]">
+          Why Choose VCare’s Home Treatment Kit?
+        </h2>
 
-        <a href="#book" class="flex items-center gap-3 rounded-md !bg-[#ffffff] px-4 py-3 text-[15px] !text-black transition-colors hover:bg-[#062C65] mt-4">
-          Book Free Consultation
-          <span class="grid h-5 w-5 place-items-center rounded bg-[#b9d84a]">
-            <img src="./src/images/leftarrw.svg" alt="" loading="lazy" />
-          </span>
-        </a>
+        <div class="mt-6 grid grid-cols-2 gap-3 md:mt-8 md:grid-cols-3 md:gap-5 lg:grid-cols-5">
+
+          <div class="rounded-lg  p-3 text-center md:bg-transparent md:p-0">
+            <h4 class="flex min-h-[40px] items-center justify-center text-sm font-medium !leading-snug text-[#151515] md:min-h-[44px] md:text-base">Backed by 23 years of Expertise</h4>
+            <p class="mt-2 text-xs !leading-[1.5] text-[#444444] md:mt-4 md:text-sm">Developed with years of expertise in hair and scalp care.</p>
+          </div>
+
+          <div class="rounded-lg  p-3 text-center md:bg-transparent md:p-0">
+            <h4 class="flex min-h-[40px] items-center justify-center text-sm font-medium !leading-snug text-[#151515] md:min-h-[44px] md:text-base">In-House R&amp;D</h4>
+            <p class="mt-2 text-xs !leading-[1.5] text-[#444444] md:mt-4 md:text-sm">Formulated by our dedicated research and development team.</p>
+          </div>
+
+          <div class="rounded-lg  p-3 text-center md:bg-transparent md:p-0">
+            <h4 class="flex min-h-[40px] items-center justify-center text-sm font-medium !leading-snug text-[#151515] md:min-h-[44px] md:text-base">Certified Manufacturing</h4>
+            <p class="mt-2 text-xs !leading-[1.5] text-[#444444] md:mt-4 md:text-sm">Manufactured in our ISO 9001 and GMP-certified facilities.</p>
+          </div>
+
+          <div class="rounded-lg  p-3 text-center md:bg-transparent md:p-0">
+            <h4 class="flex min-h-[40px] items-center justify-center text-sm font-medium !leading-snug text-[#151515] md:min-h-[44px] md:text-base">Science-Backed Formulations</h4>
+            <p class="mt-2 text-xs !leading-[1.5] text-[#444444] md:mt-4 md:text-sm">Developed through advanced research in cosmetics and nutraceuticals.</p>
+          </div>
+
+          <div class="col-span-2 rounded-lg  p-3 text-center md:col-span-1 md:bg-transparent md:p-0">
+            <h4 class="flex min-h-[40px] items-center justify-center text-sm font-medium !leading-snug text-[#151515] md:min-h-[44px] md:text-base">Focus on Quality &amp; Safety</h4>
+            <p class="mt-2 text-xs !leading-[1.5] text-[#444444] md:mt-4 md:text-sm">Formulated with a focus on quality, safety and evolving hair care needs.</p>
+          </div>
+
+        </div>
       </div>
-    </section>
 
-  </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section id="book" class="relative w-full">
+    <div class="flex flex-col items-center justify-center px-5 py-12 text-center md:my-16 md:py-10">
+      <h4 class="text-base !leading-snug !text-white md:text-xl">ANOTHER DAY OF</h4>
+      <h2 class="pt-2 !text-[30px] font-semibold !leading-tight !text-white md:!text-[40px]">WORRYING?</h2>
+      <h3 class="pt-2 !text-[20px] !leading-snug !text-white md:!text-[30px]">OR DAY ONE OF CARING?</h3>
+      <p class="pt-3 text-sm !leading-relaxed !text-white md:text-base">Begin your hair care journey with Follisix.</p>
+
+      <a href="#book" class="mt-5 flex items-center gap-3 rounded-md bg-white px-4 py-3 text-[15px] !text-black transition-colors hover:bg-[#EAF2F8]">
+        Book Free Consultation
+        <span class="grid h-5 w-5 place-items-center rounded bg-[#b9d84a]">
+          <img src="./src/images/leftarrw.svg" alt="" width="12" height="12" loading="lazy" />
+        </span>
+      </a>
+    </div>
+  </section>
+
+</div>
 
   <!-- ================= FAQ ================= -->
   <div id="faqs" class="cv-auto w-full bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE]">
@@ -681,38 +711,43 @@
           <!-- Add answers where empty. Each <details> is identical in structure. -->
           <details class="faq group">
             <summary class="faq-q">What makes Follisix different from other hair fall control products?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <div class="faq-a leading-relaxed">Follisix is designed as a structured home hair care routine.</div>
+            <div class="faq-a leading-relaxed">While most hair care routines rely on a shampoo or serum, Follisix combines four targeted formulations in a structured 7-day routine to address different aspects of hair and scalp health.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Can Follisix support hair regrowth along with hair fall control?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <div class="faq-a">Follisix supports a consistent hair care routine.</div>
+            <div class="faq-a">Yes. Follisix includes Anagenix Hair Lotion, designed to support hair growth, along with complementary formulations that focus on maintaining scalp and follicle health.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Why does Follisix follow a 7-day hair care routine?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <div class="faq-a">The routine provides a structured approach to home hair care.</div>
+            <div class="faq-a">The structured 7-day routine simplifies the application of multiple hair care products. It helps you maintain consistency without having to figure out what to apply and when.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Is Follisix only for people experiencing excessive hair fall?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <div class="faq-a">Suitability depends on individual hair and scalp concerns.</div>
+            <div class="faq-a">Follisix focuses on overall hair and scalp health, making it a potential home care option for individuals concerned about weak hair, thinning, hair fall and maintaining healthy hair growth.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Can Follisix replace clinical hair fall treatments?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <div class="faq-a">Follisix should not be considered a replacement for prescribed clinical treatments.</div>
+            <div class="faq-a">Follisix offers a comprehensive home care routine for hair fall management and hair growth support. However, clinical treatments may be necessary depending on the cause and severity of hair loss.</div>
           </details>
           <details class="faq group">
-            <summary class="faq-q">How long will one Follisix HomeCare Kit last?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <summary class="faq-q">How long will one Follisix Home Care Kit last?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+           <div class="faq-a">Each Follisix Home Care Kit is designed to support a repeating 7-day hair care routine. The duration of the kit depends on the recommended quantity and frequency of application of each product.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Is Follisix suitable for age-related hair thinning?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-a">Follisix is designed to support follicle nourishment, scalp health and healthy hair growth. Its targeted formulations can complement the management of age-related hair thinning, depending on the underlying cause.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Can I continue using my regular hair styling products?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="faq-a">Yes, provided they are compatible with the Follisix formulations. Avoid excessive heat styling and product buildup, and follow the recommended application instructions for Follisix Day Care and Night Care lotions.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Do I get expert guidance on how to use the Follisix Kit?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="faq-a">Follisix comes with a structured 7-day routine that guides you on what to apply, when to apply and how to follow your morning and night hair care steps. You can also consult a VCare hair expert for personalised guidance.</div>
           </details>
           <details class="faq group">
             <summary class="faq-q">Can I use Follisix alongside hair growth supplements?<svg class="faq-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="faq-a">Yes. Follisix focuses on external scalp care, follicle nourishment and hair growth support, while supplements can help address internal nutritional needs. Consult a hair expert to identify suitable supplements based on your individual requirements.</div>
           </details>
         </div>
 
@@ -720,6 +755,10 @@
     </section>
   </div>
 
+
+  <div class="bg-gradient-to-r from-[#1E405C] via-[#28577B] to-[#327CAE] pb-[30px] pt-6 md:pb-0 md:h-[50px]">
+  <h6 class="text-center !text-[#ffff]">Copyrights © 2026 All Rights Reserved by VCare</h6>
+</div>
   <!-- ================= SCRIPTS ================= -->
 
   <!-- Swiper removed. Remove this line too if React renders nothing on this page. -->
@@ -809,7 +848,7 @@
                 '</div>' +
               '</div>' +
             '</div>' +
-            '<span class="mt-2 text-center text-[11px] leading-tight text-[#201719]">' + p.label + '</span>';
+            '<span class="mt-2 text-center  leading-tight text-[#201719]">' + p.label + '</span>';
           grid.appendChild(wrap);
         });
       }
@@ -893,17 +932,17 @@
       var nextBtn = document.getElementById("stageNext");
       var genderButtons = document.querySelectorAll(".gender-btn");
 
-      function stages(prefix, label) {
+      function stages(prefix, label, count) {
         var out = [];
-        for (var i = 1; i <= 5; i++) {
+        for (var i = 1; i <= count; i++) {
           out.push({ stage: "Stage " + i, type: label, image: "./src/images/stage 0" + i + prefix + ".webp" });
         }
         return out;
       }
 
       var hairStages = {
-        male: stages("male", "Pattern hair loss"),
-        female: stages("female", "Female pattern hair loss")
+        male: stages("male", "Pattern hair loss", 4),
+        female: stages("female", "Female pattern hair loss", 2)
       };
 
       var currentGender = "male";
@@ -925,7 +964,7 @@
               '<img src="' + item.image + '" alt="' + item.stage + ' ' + item.type + '" width="374" height="426" loading="lazy" decoding="async" class="h-full w-full object-cover" />' +
             '</div>' +
             '<h4 class="mt-4 !text-start font-medium text-[#111111]">' + item.stage + '</h4>' +
-            '<span class="mt-2 block text-sm !text-[#585858]">' + item.type + '</span>';
+            '<span class="mt-2 block text-sm ">' + item.type + '</span>';
           track.appendChild(card);
         });
         track.scrollLeft = 0;
