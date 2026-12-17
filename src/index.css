@@ -182,3 +182,29 @@
       .vc-marquee { overflow-x: auto; }
       .vc-marquee-list { animation: none; }
     }
+
+      .rm-btn { display: none; }
+
+    @media (max-width: 639px) {
+      #whats_inside .flip-card-inner { display: grid !important; height: auto !important; }
+      #whats_inside .flip-card-front,
+      #whats_inside .flip-card-back {
+        position: relative !important;
+        grid-area: 1 / 1;
+        height: auto !important;
+        min-height: 0 !important;
+      }
+      #whats_inside .flip-card:not(.is-expanded) ul > li:nth-child(n+3) { display: none; }
+      #whats_inside .rm-btn {
+        display: block;
+        align-self: flex-start;
+        margin-top: 12px;
+        padding: 6px 0;
+        background: none;
+        border: 0;
+        font-size: 13px;
+        font-weight: 600;
+        
+        color: #062C65;
+      }
+    }

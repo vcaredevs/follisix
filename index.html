@@ -575,12 +575,12 @@
 
       </div>
 
-      <div class="mt-6 overflow-x-auto rounded-lg border border-[#E2D3D0]">
-        <div class="min-w-[560px]">
-          <div class="grid grid-cols-[110px_1fr_1fr] bg-white px-4 py-4 text-sm font-semibold text-[#201719] md:grid-cols-[140px_1fr_1fr]">
-            <h4>Day</h4>
-            <h4 class="font-medium">Morning application</h4>
-            <h4 class="font-medium">Night application</h4>
+      <div class="mt-6 overflow-hidden rounded-lg border border-[#E2D3D0]">
+        <div class="w-full">
+          <div class="grid grid-cols-[68px_minmax(0,1fr)_minmax(0,1fr)] gap-2 bg-white px-3 py-3 font-semibold text-[#201719] md:grid-cols-[140px_1fr_1fr] md:gap-0 md:px-4 md:py-4">
+            <h4 class="!text-xs md:!text-sm">Day</h4>
+            <h4 class="font-medium !text-xs md:!text-sm">Morning application</h4>
+            <h4 class="font-medium !text-xs md:!text-sm">Night application</h4>
           </div>
           <div id="tableBody"></div>
         </div>
@@ -629,13 +629,27 @@
           </ul>
         </div>
 
-        <div class="w-full">
-          <div class="flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-[#F2F2F2]">
-            <span class="text-sm font-medium text-black">Video</span>
-            <!-- When you add the video: use <iframe loading="lazy" ...> or a poster image + click-to-load -->
-          </div>
-        </div>
+     <div class="w-full">
+  <div class="aspect-video w-full overflow-hidden rounded-lg bg-[#F2F2F2]">
 
+    <video
+      class="h-full w-full object-cover"
+      autoplay
+      muted
+      loop
+      controls
+      playsinline
+      preload="auto"
+    >
+      <source
+        src="./src/vedio/WhatsApp Video 2026-12-17 at 2.41.58 PM.mp4"
+        type="video/mp4"
+      />
+      Your browser does not support HTML5 video.
+    </video>
+
+  </div>
+</div>
       </div>
 
       <div class="mt-10 md:mt-12">
@@ -799,6 +813,31 @@
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
       });
     });
+      (function () {
+      document.querySelectorAll('#whats_inside .flip-card').forEach(function (card) {
+        var buttons = [];
+        card.querySelectorAll('ul').forEach(function (ul) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'rm-btn';
+          btn.textContent = 'Read more';
+          btn.setAttribute('aria-expanded', 'false');
+          ul.insertAdjacentElement('afterend', btn);
+          buttons.push(btn);
+
+          // Stop the tap or key press from also flipping the card
+          btn.addEventListener('keydown', function (e) { e.stopPropagation(); });
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = card.classList.toggle('is-expanded');
+            buttons.forEach(function (b) {
+              b.textContent = open ? 'Read less' : 'Read more';
+              b.setAttribute('aria-expanded', open);
+            });
+          });
+        });
+      });
+    })();
 
     // 7-day routine
     (function () {
