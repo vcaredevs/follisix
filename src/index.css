@@ -208,3 +208,16 @@
         color: #062C65;
       }
     }
+      @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    14% { transform: scale(1.08); }
+    28% { transform: scale(1); }
+    42% { transform: scale(1.08); }
+    56% { transform: scale(1); }
+  }
+
+  .heartbeat {
+    display: inline-block;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    transform-origin: center;
+  }
